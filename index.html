@@ -242,6 +242,7 @@ html{scroll-behavior:smooth}
 .ship-opt{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:12px;cursor:pointer}.ship-opt:has(input:checked){background:var(--soft)}.ship-opt input{accent-color:var(--red);margin-top:3px;width:18px;height:18px;flex:none}.ship-opt b{display:block;font-size:.95rem}.ship-opt small{color:var(--muted);font-size:.8rem}
 .ship-form{display:grid;gap:10px;margin-top:10px;padding-top:12px;border-top:1px dashed var(--line)}.ship-title{font-family:var(--fd);color:var(--h)}.ship-form label{display:grid;gap:4px;font-size:.8rem;font-weight:700;color:var(--muted)}
 .ship-form input,.ship-form select,.ship-form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}.ship-form textarea{resize:vertical}.ship-form .bad{border-color:#d0263a;box-shadow:0 0 0 3px #d0263a22}
+.ship-warn{margin:0;padding:10px 12px;border-radius:12px;background:#fff3cd;color:#5c4400;font-size:.85rem;line-height:1.45}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .ship-warn{background:#3a2f12;color:#f4dfa0}}
 .ship-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.total.sub{font-family:inherit;font-size:.9rem;color:var(--muted);margin-bottom:4px}
 </style>
 </head>
@@ -349,7 +350,7 @@ function waLink() {
   const lines = Object.entries(cart).map(([id, n]) => { const p = keys.get(id); return `- ${n} x ${p.name} (${p.price})` + (/^https?:/.test(location.href) ? `\n  Ver foto: ${location.href.split('#')[0]}#${id}` : ''); });
   let msg = `Hola, quiero pedir de Cero Ocho:\n${lines.join('\n')}\n`;
   if (ship.mode === 'correos') {
-    msg += `\nEnvío por Correos: ${money(ENVIO)}\nTotal con envío: ${money(total() + ENVIO)}\n\nDATOS PARA ENVÍO\nNombre: ${ship.name}\nTeléfono: ${ship.tel}\nProvincia: ${ship.prov}\nCantón: ${ship.canton}\nDistrito: ${ship.dist}\nDirección exacta: ${ship.senas}`;
+    msg += `\nEnvío por Correos: ${money(ENVIO)}\nTotal con envío: ${money(total() + ENVIO)}\n(Entiendo que el envío tarda de 2 a 3 días)\n\nDATOS PARA ENVÍO\nNombre: ${ship.name}\nTeléfono: ${ship.tel}\nProvincia: ${ship.prov}\nCantón: ${ship.canton}\nDistrito: ${ship.dist}\nDirección exacta: ${ship.senas}`;
   } else msg += `Total con precio publicado: ${money(total())}\nEntrega: en Naranjo, Sarchí, Palmares o en la feria`;
   return 'https://wa.me/50685077409?text=' + encodeURIComponent(msg);
 }
@@ -359,8 +360,8 @@ function renderBag() {
     ? `<ul class="cart-lines">${rows}</ul>
 <fieldset class="ship"><legend>¿Cómo lo recibís?</legend>
 <label class="ship-opt"><input type="radio" name="shipmode" value="local" ${ship.mode !== 'correos' ? 'checked' : ''}><span><b>Entrega inmediata</b><small>Naranjo, Sarchí, Palmares o en la feria</small></span></label>
-<label class="ship-opt"><input type="radio" name="shipmode" value="correos" ${ship.mode === 'correos' ? 'checked' : ''}><span><b>Envío por Correos · ${money(ENVIO)}</b><small>Llega en 2 a 3 días · te pasamos el número de guía</small></span></label>
-${ship.mode === 'correos' ? `<div class="ship-form"><strong class="ship-title">Datos para envío</strong>
+<label class="ship-opt"><input type="radio" name="shipmode" value="correos" ${ship.mode === 'correos' ? 'checked' : ''}><span><b>Envío por Correos · ${money(ENVIO)}</b><small>Tarda de 2 a 3 días</small></span></label>
+${ship.mode === 'correos' ? `<div class="ship-form"><p class="ship-warn">📦 <b>El envío por Correos tarda de 2 a 3 días.</b> Cuando lo entreguemos a Correos te compartimos el número de guía.</p><strong class="ship-title">Datos para envío</strong>
 <label>Nombre completo<input data-ship="name" autocomplete="name" value="${esc(ship.name)}"></label>
 <label>Teléfono<input data-ship="tel" type="tel" inputmode="tel" autocomplete="tel" value="${esc(ship.tel)}"></label>
 <label>Provincia<select data-ship="prov"><option value="">Elegí…</option>${['San José','Alajuela','Cartago','Heredia','Guanacaste','Puntarenas','Limón'].map(v => `<option ${ship.prov === v ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
