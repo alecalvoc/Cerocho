@@ -238,6 +238,11 @@ html{scroll-behavior:smooth}
 .maps-menu{display:grid;gap:8px;margin-top:8px}
 .maps-menu a{display:block;text-align:center;text-decoration:none;font-weight:850;font-size:.92rem;padding:12px 14px;border-radius:14px;background:var(--cream);color:var(--red);box-shadow:0 8px 16px -12px #0007}
 .maps-menu a:hover{background:var(--pink)}
+.ship{border:1px solid var(--line);border-radius:16px;padding:12px 14px 14px;margin:0 0 14px;background:var(--card)}.ship legend{font-weight:800;padding:0 6px;color:var(--h)}
+.ship-opt{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:12px;cursor:pointer}.ship-opt:has(input:checked){background:var(--soft)}.ship-opt input{accent-color:var(--red);margin-top:3px;width:18px;height:18px;flex:none}.ship-opt b{display:block;font-size:.95rem}.ship-opt small{color:var(--muted);font-size:.8rem}
+.ship-form{display:grid;gap:10px;margin-top:10px;padding-top:12px;border-top:1px dashed var(--line)}.ship-title{font-family:var(--fd);color:var(--h)}.ship-form label{display:grid;gap:4px;font-size:.8rem;font-weight:700;color:var(--muted)}
+.ship-form input,.ship-form select,.ship-form textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}.ship-form textarea{resize:vertical}.ship-form .bad{border-color:#d0263a;box-shadow:0 0 0 3px #d0263a22}
+.ship-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.total.sub{font-family:inherit;font-size:.9rem;color:var(--muted);margin-bottom:4px}
 </style>
 </head>
 <body>
@@ -335,15 +340,35 @@ function add(id, btn) {
   t.textContent = ok ? `${keys.get(id).name} en tu bolsa.` : 'Máximo de 99 unidades por producto.';
   t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200);
 }
+const ENVIO = 4000;
+let ship = { mode: 'local', name: '', tel: '', prov: '', canton: '', dist: '', senas: '' };
+try { Object.assign(ship, JSON.parse(localStorage.getItem('cero-ocho-envio') || '{}')); } catch (e) {}
+const saveShip = () => { try { localStorage.setItem('cero-ocho-envio', JSON.stringify(ship)); } catch (e) {} };
+const SHIP_F = [['name', 'Nombre completo'], ['tel', 'Teléfono'], ['prov', 'Provincia'], ['canton', 'Cantón'], ['dist', 'Distrito'], ['senas', 'Dirección exacta (señas)']];
 function waLink() {
   const lines = Object.entries(cart).map(([id, n]) => { const p = keys.get(id); return `- ${n} x ${p.name} (${p.price})` + (/^https?:/.test(location.href) ? `\n  Ver foto: ${location.href.split('#')[0]}#${id}` : ''); });
-  const msg = `Hola, quiero pedir de Cero Ocho:\n${lines.join('\n')}\nTotal con precio publicado: ${money(total())}`;
+  let msg = `Hola, quiero pedir de Cero Ocho:\n${lines.join('\n')}\n`;
+  if (ship.mode === 'correos') {
+    msg += `\nEnvío por Correos: ${money(ENVIO)}\nTotal con envío: ${money(total() + ENVIO)}\n\nDATOS PARA ENVÍO\nNombre: ${ship.name}\nTeléfono: ${ship.tel}\nProvincia: ${ship.prov}\nCantón: ${ship.canton}\nDistrito: ${ship.dist}\nDirección exacta: ${ship.senas}`;
+  } else msg += `Total con precio publicado: ${money(total())}\nEntrega: en Naranjo, Sarchí, Palmares o en la feria`;
   return 'https://wa.me/50685077409?text=' + encodeURIComponent(msg);
 }
 function renderBag() {
   const rows = Object.entries(cart).map(([id, n]) => { const p = keys.get(id); return `<li class="cart-line"><img src="${p.img}" alt=""><div><h3>${esc(p.name)}</h3><div class="qty"><button type="button" data-id="${id}" data-step="-1" aria-label="Quitar una unidad de ${esc(p.name)}">−</button><span>${n}</span><button type="button" data-id="${id}" data-step="1" aria-label="Agregar una unidad de ${esc(p.name)}" ${n === 99 ? 'disabled' : ''}>+</button><button type="button" class="remove" data-id="${id}" data-step="-${n}" aria-label="Quitar ${esc(p.name)}">Quitar</button></div></div></li>`; }).join('');
   $('bag-content').innerHTML = rows
-    ? `<ul class="cart-lines">${rows}</ul><div class="total"><span>Total</span><span>${money(total())}</span></div><p class="cart-note">El total suma solo los productos con precio publicado; los de “Consultar” se confirman por WhatsApp.</p><a class="button" style="width:100%" href="${waLink()}" target="_blank" rel="noopener">${I.wa}Pedir por WhatsApp</a>`
+    ? `<ul class="cart-lines">${rows}</ul>
+<fieldset class="ship"><legend>¿Cómo lo recibís?</legend>
+<label class="ship-opt"><input type="radio" name="shipmode" value="local" ${ship.mode !== 'correos' ? 'checked' : ''}><span><b>Entrega inmediata</b><small>Naranjo, Sarchí, Palmares o en la feria</small></span></label>
+<label class="ship-opt"><input type="radio" name="shipmode" value="correos" ${ship.mode === 'correos' ? 'checked' : ''}><span><b>Envío por Correos · ${money(ENVIO)}</b><small>Llega en 2 a 3 días · te pasamos el número de guía</small></span></label>
+${ship.mode === 'correos' ? `<div class="ship-form"><strong class="ship-title">Datos para envío</strong>
+<label>Nombre completo<input data-ship="name" autocomplete="name" value="${esc(ship.name)}"></label>
+<label>Teléfono<input data-ship="tel" type="tel" inputmode="tel" autocomplete="tel" value="${esc(ship.tel)}"></label>
+<label>Provincia<select data-ship="prov"><option value="">Elegí…</option>${['San José','Alajuela','Cartago','Heredia','Guanacaste','Puntarenas','Limón'].map(v => `<option ${ship.prov === v ? 'selected' : ''}>${v}</option>`).join('')}</select></label>
+<div class="ship-2"><label>Cantón<input data-ship="canton" value="${esc(ship.canton)}"></label><label>Distrito<input data-ship="dist" value="${esc(ship.dist)}"></label></div>
+<label>Dirección exacta<textarea data-ship="senas" rows="3" placeholder="Todas las señas: color de casa, portón, etc.">${esc(ship.senas)}</textarea></label></div>` : ''}
+</fieldset>
+${ship.mode === 'correos' ? `<div class="total sub"><span>Productos</span><span>${money(total())}</span></div><div class="total sub"><span>Envío por Correos</span><span>${money(ENVIO)}</span></div>` : ''}
+<div class="total"><span>Total</span><span>${money(total() + (ship.mode === 'correos' ? ENVIO : 0))}</span></div><p class="cart-note">El total suma solo los productos con precio publicado; los de “Consultar” se confirman por WhatsApp.</p><a class="button" id="wa-order" style="width:100%" href="${waLink()}" target="_blank" rel="noopener">${I.wa}Pedir por WhatsApp</a>`
     : `<h3>Tu bolsa está vacía.</h3><p class="cart-note">Agregá productos de la vitrina para armar tu pedido.</p><form method="dialog"><button class="button secondary">Volver a explorar</button></form>`;
 }
 document.addEventListener('click',e=>{const m=document.getElementById('maps');if(m&&m.open&&!m.contains(e.target))m.open=false;});
@@ -373,6 +398,17 @@ $('detail-content').addEventListener('click', e => {
 });
 $('detail').addEventListener('keydown', e => { const gl = $('gal'); if (!gl || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return; gl.scrollBy({ left: gl.clientWidth * (e.key === 'ArrowRight' ? 1 : -1), behavior: 'smooth' }); });
 $('open-bag').addEventListener('click', () => { renderBag(); $('bag').showModal(); });
+$('bag-content').addEventListener('change', e => { if (e.target.name === 'shipmode') { ship.mode = e.target.value; saveShip(); renderBag(); } });
+$('bag-content').addEventListener('input', e => { const k = e.target.dataset.ship; if (!k) return; ship[k] = e.target.value; e.target.classList.remove('bad'); saveShip(); const a = $('wa-order'); if (a) a.href = waLink(); });
+$('bag-content').addEventListener('click', e => {
+  if (!e.target.closest('#wa-order') || ship.mode !== 'correos') return;
+  const miss = SHIP_F.filter(([k]) => !String(ship[k] || '').trim());
+  if (!miss.length) return;
+  e.preventDefault();
+  miss.forEach(([k]) => { const el = document.querySelector(`[data-ship="${k}"]`); if (el) el.classList.add('bad'); });
+  const f = document.querySelector(`[data-ship="${miss[0][0]}"]`); if (f) { f.focus(); f.scrollIntoView({ block: 'center', behavior: 'smooth' }); }
+  const t = $('toast'); t.textContent = 'Falta: ' + miss.map(m => m[1]).join(', ') + '.'; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 3200);
+});
 $('bag-content').addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (b) change(b.dataset.id, Number(b.dataset.step)); });
 (function ux(){
   PRODUCTS.forEach((p, i) => { p._o = i; });
