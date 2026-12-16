@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cero Ocho | Catálogo de Navidad</title>
+<meta property="og:title" content="Cero Ocho | Catálogo de Navidad">
+<meta name="description" content="Regalitos navideños de Cero Ocho con entrega inmediata en Costa Rica.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#fbafed;--red:#650203;--h:#650203;--ink:#302225;--cream:#fffaf5;--muted:#66545a;--line:#e6d8d8;--card:#fff;--soft:#f9e3ed;--max:1180px;--fd:"Bricolage Grotesque","Manrope",system-ui,sans-serif;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--h:#ffb3c4;--ink:#f6e9ea;--cream:#1d1214;--muted:#c9adb1;--line:#4a2f33;--card:#2a1a1d;--soft:#2f1d21}}
+:root[data-theme="dark"]{--h:#ffb3c4;--ink:#f6e9ea;--cream:#1d1214;--muted:#c9adb1;--line:#4a2f33;--card:#2a1a1d;--soft:#2f1d21}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--cream)}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--cream)}main{overflow:hidden}a{color:inherit}button,input{font:inherit}button{cursor:pointer}button:disabled{opacity:.5;cursor:default}:focus-visible{outline:3px solid var(--h);outline-offset:3px}
+.wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}[hidden]{display:none!important}.eyebrow{font-weight:850;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase}.accent{color:var(--h)}.lede{line-height:1.6}
+.topline{background:var(--red);color:#fff2f7;display:grid;place-items:center;padding:8px 18px;text-align:center;font-size:.69rem;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+.head{border-bottom:1px solid var(--line)}.nav{min-height:70px;display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center}
+.wordmark{text-decoration:none;color:var(--h);font-weight:950;font-size:1.2rem;letter-spacing:-.055em}.links{display:flex;gap:26px;font-size:.88rem;font-weight:800}.links a{text-decoration:none}.links a:hover{text-decoration:underline;text-underline-offset:5px}
+.nav-actions{justify-self:end;display:flex;gap:10px}.button{border:1px solid var(--red);display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;border-radius:100px;font-weight:850;text-decoration:none;padding:11px 17px;background:var(--red);color:#fff9fc}.button:hover{filter:brightness(1.2)}.button.secondary{background:transparent;color:var(--h);border-color:var(--h)}.button.secondary:hover{background:var(--soft);filter:none}
+.icon-button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;border-radius:100px;border:1px solid var(--line);background:transparent;color:var(--h);font-weight:850}
+.count{display:grid;min-width:22px;height:22px;padding:0 4px;place-items:center;border-radius:50px;background:var(--pink);color:var(--red);font-size:.72rem}
+.hero{background:var(--pink);color:#650203}.hero-inner{display:grid;grid-template-columns:1.13fr .87fr;align-items:center;gap:28px;min-height:440px;padding-block:56px}
+.hero h1{font-size:clamp(3rem,7.3vw,6.3rem);line-height:.9;letter-spacing:-.077em;margin:15px 0 20px;font-weight:950}.hero h1 span{display:block}.hero p{font-size:clamp(1rem,1.7vw,1.2rem);max-width:42ch;margin:0 0 24px}
+.hero .button{background:#650203;border-color:#650203;color:#fff9fc}
+.panel{position:relative;min-height:280px;align-self:stretch;display:grid;place-items:center;border:1px solid #65020357;border-radius:25px;overflow:hidden;text-align:center}.panel b{font-size:clamp(3rem,8vw,5.6rem);line-height:.88;letter-spacing:-.07em;font-weight:950}.panel i{font-style:normal;position:absolute;font-size:2.2rem}.panel .a{left:18px;top:12px}.panel .b{right:17px;bottom:13px}.panel small{position:absolute;left:19px;bottom:14px;font-size:.62rem;letter-spacing:.145em;font-weight:850}
+.ribbon{background:var(--red);color:#fff0f6}.ribbon .wrap{min-height:46px;display:flex;align-items:center;justify-content:space-between;gap:13px;font-size:.69rem;letter-spacing:.19em;font-weight:900;text-transform:uppercase}.ribbon b{color:var(--pink)}
+.catalog{padding-block:64px 66px;scroll-margin-top:70px}.section-heading{display:grid;grid-template-columns:1fr minmax(200px,330px);align-items:end;gap:24px;margin-bottom:25px}.section-heading h2,.about h2{font-size:clamp(2.6rem,6vw,4.8rem);line-height:.96;letter-spacing:-.075em;color:var(--h);margin:8px 0 0;font-weight:950}.section-heading p{color:var(--muted);margin:0;line-height:1.6}
+.tools{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:22px 0 15px}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{background:transparent;color:var(--h);border:1px solid var(--line);padding:10px 14px;min-height:42px;border-radius:99px;font-size:.85rem;font-weight:800}.filter:hover,.filter[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.search{display:flex;align-items:center;gap:8px;padding:0 14px;border:1px solid var(--line);border-radius:99px;background:var(--card);min-height:42px}.search input{border:0;background:none;outline:0;min-width:0;width:170px;color:var(--ink);font-size:.88rem}.search:focus-within{outline:2px solid var(--h);outline-offset:2px}
+.result{color:var(--muted);font-size:.8rem;min-height:1.35em;margin:0 0 13px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{min-width:0;border:1px solid var(--line);border-radius:19px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}.visual{width:100%;border:0;padding:0;position:relative;aspect-ratio:1;background:var(--soft);display:block}.visual img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;left:10px;top:10px;font-size:.6rem;font-weight:900;letter-spacing:.1em;border-radius:100px;background:#ffffffe6;color:#650203;padding:6px 9px}
+.tile-info{padding:14px;display:flex;flex-direction:column;gap:5px;flex:1}.tile-info h3{font-size:1rem;line-height:1.2;margin:0;color:var(--h);letter-spacing:-.02em}.tile-info p{color:var(--muted);margin:0;font-size:.78rem}.price{font-weight:950;font-size:1.15rem;color:var(--h);margin-top:auto;padding-top:6px}.tile-info .button{font-size:.8rem;width:100%;margin-top:6px}
+.no-results{grid-column:1/-1;border:1px dashed var(--line);padding:24px;border-radius:17px;color:var(--muted)}
+.about{background:var(--soft);border-block:1px solid var(--line);padding:56px 0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}.about p{line-height:1.65;max-width:49ch;color:var(--muted)}
+.faq{padding:50px 0 60px}.faq-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:30px}.faq h2{margin:8px 0 0;letter-spacing:-.05em;font-size:clamp(2rem,4vw,3.5rem);line-height:1;color:var(--h)}.faq details{border-bottom:1px solid var(--line);padding:13px 0;color:var(--muted)}.faq details:first-child{border-top:1px solid var(--line)}.faq summary{cursor:pointer;color:var(--h);font-weight:850}.faq p{line-height:1.55;margin:9px 0 0}
+.footer{color:#fff1f6;background:var(--red);padding:28px 0}.footer-row{display:grid;grid-template-columns:1fr auto;gap:17px;align-items:center}.footer strong{font-size:1.2rem;font-weight:950;letter-spacing:-.05em}.footer p,.footer a{font-size:.8rem;margin:7px 0 0}.footer a{font-weight:800}
+.dialog{color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:22px;padding:0;width:min(690px,calc(100% - 28px));max-height:calc(100dvh - 28px)}.dialog::backdrop{background:#2c101780}.dialog-header{display:flex;align-items:center;justify-content:space-between;padding:16px 19px;border-bottom:1px solid var(--line)}.dialog-header strong{color:var(--h)}.dialog-header form{margin:0}
+.sheet{margin:0 0 0 auto;width:min(420px,100%);min-height:100dvh;max-height:100dvh;border-radius:18px 0 0 18px;border-right:0}.sheet-content{padding:17px 19px}.cart-lines{list-style:none;padding:0;margin:0 0 14px}.cart-line{display:grid;grid-template-columns:56px 1fr;column-gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.cart-line img{width:56px;height:56px;border-radius:10px;object-fit:cover}.cart-line h3{margin:0 0 6px;font-size:.92rem;color:var(--h)}
+.qty{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.qty button{min-height:32px;min-width:32px;border-radius:8px;border:1px solid var(--line);color:var(--h);background:var(--card);font-weight:850}.qty .remove{margin-left:auto;border:0;background:transparent;text-decoration:underline}.cart-note{color:var(--muted);font-size:.81rem;line-height:1.55}.total{display:flex;justify-content:space-between;font-weight:950;font-size:1.15rem;color:var(--h);margin:6px 0 12px}
+.detail{display:grid;grid-template-columns:1fr 1fr}.detail img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block}.detail-copy{padding:20px}.detail-copy h2{color:var(--h);font-size:clamp(1.5rem,4vw,2.2rem);line-height:1;letter-spacing:-.045em;margin:8px 0 12px}.detail-copy p{line-height:1.5;color:var(--muted)}
+.toast{position:fixed;z-index:8;left:50%;bottom:calc(17px + env(safe-area-inset-bottom,0px));transform:translate(-50%,8px);opacity:0;pointer-events:none;background:var(--red);color:#fff;padding:11px 17px;border-radius:99px;font-size:.82rem;font-weight:800;max-width:calc(100% - 20px);text-align:center;transition:transform .15s,opacity .15s}.toast.show{transform:translate(-50%,0);opacity:1}
+@media(max-width:860px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:780px){.wrap{width:calc(100% - 36px)}.nav{grid-template-columns:1fr auto;min-height:62px}.links{display:none}}
+@media(max-width:590px){.hero-inner,.section-heading,.about-grid,.faq-grid{grid-template-columns:1fr}.hero-inner{min-height:0;gap:22px;padding-block:32px 25px}.panel{min-height:180px}.hero h1{font-size:clamp(2.65rem,11vw,4rem)}.ribbon .wrap{font-size:.56rem;letter-spacing:.1em}.catalog{padding-block:40px}.tools{flex-direction:column;align-items:stretch}.search input{width:100%}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile-info{padding:11px}.tile-info h3{font-size:.9rem}.tile-info .button{font-size:.72rem;padding-inline:6px}.about,.faq{padding-block:34px}.about-grid,.faq-grid{gap:16px}.detail{grid-template-columns:1fr}.detail img{min-height:0;aspect-ratio:1}.sheet{border-radius:0}.footer-row{grid-template-columns:1fr}}
+
+body{-webkit-font-smoothing:antialiased}
+h1,h2,h3,.wordmark,.price,.panel b,.footer strong{font-family:var(--fd)}
+.i{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.head{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--cream) 90%,transparent);backdrop-filter:blur(14px)}
+.wordmark{font-weight:800;letter-spacing:-.03em;font-size:1.3rem}
+.links{font-weight:600;font-size:.9rem}
+.topline{font-size:.68rem;letter-spacing:.12em;font-weight:700;padding:7px 18px}
+.button{font-weight:700;font-size:.9rem;letter-spacing:0;padding:11px 20px}
+.hero h1{font-weight:800;letter-spacing:-.045em;line-height:.95}
+.hero .eyebrow,.eyebrow{font-weight:700;letter-spacing:.12em}
+.section-heading h2,.about h2,.faq h2{font-weight:800;letter-spacing:-.04em;line-height:1}
+.panel b{font-weight:800;letter-spacing:-.05em;line-height:.9}
+.panel .spark{position:absolute;right:22px;top:20px;width:30px;height:30px;color:#650203}
+.panel .spark.two{left:24px;right:auto;top:auto;bottom:70px;width:18px;height:18px}
+.chips{position:absolute;left:18px;bottom:16px;display:flex;gap:8px;flex-wrap:wrap}.chips span{background:#fffaf5;color:#650203;border-radius:99px;padding:7px 12px;font-size:.72rem;font-weight:700}
+.ribbon .wrap{font-weight:700;letter-spacing:.14em;font-size:.68rem}.ribbon b{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--pink);font-size:0}
+.filters{gap:8px}.filter{font-weight:600;font-size:.84rem;padding:9px 16px;min-height:40px;white-space:nowrap}
+.search{min-height:44px;color:var(--muted)}.search input{font-family:inherit}
+.tile{border-radius:18px;transition:transform .2s ease,box-shadow .2s ease}.tile:hover{transform:translateY(-3px);box-shadow:0 16px 30px -20px #650203aa}
+.visual{overflow:hidden}.visual img{transition:transform .45s ease}.tile:hover .visual img{transform:scale(1.05)}
+.badge{text-transform:none;font-weight:700;letter-spacing:.02em;font-size:.68rem;padding:5px 10px;background:#fffffff2}
+.tile-info h3{font-weight:700;font-size:.98rem;letter-spacing:-.01em;line-height:1.25}.tile-info p{font-size:.78rem;line-height:1.4}
+.price{font-weight:800;font-size:1.2rem;letter-spacing:-.02em}
+.tile-info .button{min-height:42px;font-size:.84rem;border-radius:12px;gap:7px}
+.dialog{border-radius:24px}.dialog-header strong{font-family:var(--fd);font-size:1.1rem}
+.icon-button{width:40px;height:40px;min-width:40px;padding:0}
+.qty button{border-radius:50%;width:32px;height:32px;padding:0;font-weight:700}
+.cart-line img{border-radius:12px}.total{font-family:var(--fd)}
+.toast{font-weight:700}
+.footer a{display:inline-flex;gap:6px;align-items:center}
+@media(max-width:780px){.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-18px;padding-inline:18px}.filters::-webkit-scrollbar{display:none}.wordmark{font-size:1.15rem}#open-bag .lbl{display:none}}
+
+.tools{margin:22px 0 18px;justify-content:flex-start;flex-wrap:wrap;gap:10px}.tools .result{margin:0 0 0 auto;min-height:0}.search{flex:1;max-width:380px}.search input{width:100%}
+#open-filters{display:none;gap:8px;min-height:44px}
+.shop{display:grid;grid-template-columns:240px minmax(0,1fr);gap:36px;align-items:start}
+.side{position:sticky;top:calc(84px + env(safe-area-inset-top,0px));font-size:.88rem}
+.side-actions{display:flex;align-items:center;gap:10px}.side-close{display:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--red);background:#fff;color:var(--red);align-items:center;justify-content:center;cursor:pointer;padding:0}.side-close .i{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+@media(max-width:900px){.side-close{display:inline-flex}}
+.side-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.side-head strong{font-family:var(--fd);font-size:1.15rem}
+.reset{background:none;border:0;color:var(--muted);font-weight:600;text-decoration:underline;font-size:.8rem}
+.grp{border-top:1px solid var(--line);padding:16px 0}.grp h4{margin:0 0 8px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--h)}
+.chk{display:flex;align-items:center;gap:10px;padding:6px 0;cursor:pointer}.chk span{flex:1}.chk em{font-style:normal;color:var(--muted);font-size:.78rem}
+.chk input{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:1.5px solid var(--h);border-radius:4px;display:grid;place-items:center;margin:0;flex:none;background:transparent}
+.chk input:checked{background:var(--red);border-color:var(--red)}.chk input:checked::after{content:"";width:9px;height:5px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.active{display:flex;gap:8px;flex-wrap:wrap}.active:not(:empty){margin-bottom:16px}.achip{display:inline-flex;gap:6px;align-items:center;background:var(--soft);color:var(--h);border:0;border-radius:99px;padding:7px 12px;font-weight:600;font-size:.78rem}.achip .i{width:13px;height:13px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px}
+.tile{background:transparent;border:0;border-radius:0}.tile:hover{transform:none;box-shadow:none}.tile:hover .visual img{transform:scale(1.04)}
+.vwrap{position:relative;border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--soft) 55%,var(--cream))}.visual{aspect-ratio:1;border-radius:0}
+.fav{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;border:0;background:#fffffff0;color:#650203;display:grid;place-items:center;padding:0}.fav .i{width:17px;height:17px}.fav[aria-pressed="true"] .i{fill:#b3262e;stroke:#b3262e}
+.tile-info{flex-direction:row;justify-content:space-between;align-items:flex-end;padding:12px 2px 0;gap:10px}.meta{display:flex;flex-direction:column;gap:3px;min-width:0}.cat{font-size:.74rem;color:var(--muted)}.tile-info h3{font-size:.95rem}.price{margin-top:2px;padding:0;font-size:1.05rem}
+.add{width:40px;height:40px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;flex:none;padding:0;transition:transform .15s}.add:hover{transform:scale(1.08)}.add .i{width:18px;height:18px}
+@media(max-width:900px){.shop{grid-template-columns:1fr;gap:0}.side{display:none;position:static;margin-bottom:18px;background:var(--soft);border-radius:16px;padding:16px}.side.open{display:block}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#open-filters{display:inline-flex}}
+@media(max-width:590px){.tools{flex-direction:row;align-items:center}.tile-info h3{font-size:.88rem}.add{width:36px;height:36px}.grid{gap:20px 10px}}
+
+/* movimiento */
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.35)}100%{transform:scale(1)}}
+@keyframes bump{0%,100%{transform:scale(1)}40%{transform:scale(1.18) rotate(-4deg)}70%{transform:scale(.96)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(14deg)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes fall{from{transform:translateY(-12px);opacity:0}15%{opacity:.8}to{transform:translateY(320px);opacity:0}}
+@keyframes dlg{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes sheetin{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+.hero .eyebrow,.hero h1 span,.hero h1,.hero p,.hero .button{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.hero .eyebrow{animation-delay:.05s}.hero h1{animation-delay:.12s}.hero p{animation-delay:.24s}.hero .button{animation-delay:.34s}
+.panel{animation:up .8s .2s cubic-bezier(.2,.7,.2,1) both}
+.panel .spark{animation:floaty 5s ease-in-out infinite}.panel .spark.two{animation-duration:7s;animation-delay:-2s}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden}.snow i{position:absolute;top:-10px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:0;animation:fall 6s linear infinite}
+.snow i:nth-child(1){left:12%;animation-delay:0s}.snow i:nth-child(2){left:28%;animation-delay:1.8s;width:4px;height:4px}.snow i:nth-child(3){left:46%;animation-delay:3.2s}.snow i:nth-child(4){left:63%;animation-delay:.9s;width:4px;height:4px}.snow i:nth-child(5){left:79%;animation-delay:2.6s}.snow i:nth-child(6){left:92%;animation-delay:4.1s;width:5px;height:5px}
+.ribbon{overflow:hidden}.ribbon .track{display:flex;width:max-content;animation:slide 24s linear infinite}.ribbon .track>div{display:flex;align-items:center;gap:26px;padding:0 13px;min-height:46px;white-space:nowrap;font-size:.68rem;letter-spacing:.14em;font-weight:700;text-transform:uppercase}.ribbon:hover .track{animation-play-state:paused}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
+.tile{animation:up .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--n,0)*45ms)}
+.vwrap{transition:box-shadow .25s}.tile:hover .vwrap{box-shadow:0 18px 32px -22px #650203bb}
+.fav{transition:transform .15s}.fav:hover{transform:scale(1.12)}.fav.pop{animation:pop .35s ease}
+.add{transition:transform .15s,background .2s}.add:active{transform:scale(.9)}.add.done{background:var(--grn,#1f6b4a)}
+.button{transition:transform .15s,filter .2s,background .2s}.button:active{transform:scale(.97)}
+.filter,.chk,.achip{transition:background .2s,color .2s,border-color .2s}
+#open-bag.bump{animation:bump .5s ease}.count{transition:transform .2s}
+.dialog[open]{animation:dlg .25s ease}.sheet[open]{animation:sheetin .3s cubic-bezier(.2,.7,.2,1)}.dialog::backdrop{animation:fadein .25s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.cart-line{animation:up .3s ease both}
+.faq details{transition:background .2s}.faq details[open]{background:var(--soft)}.faq details[open] summary{margin-bottom:2px}
+.faq details p{animation:up .3s ease both}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.snow{display:none}}
+
+/* navidad */
+@keyframes twinkle{0%,100%{opacity:1;filter:brightness(1.15)}50%{opacity:.35;filter:brightness(.8)}}
+@keyframes swing{0%,100%{transform:rotate(7deg)}50%{transform:rotate(-7deg)}}
+@keyframes snowfall{from{top:-12px;opacity:0}12%{opacity:.9}to{top:100%;opacity:0}}
+@keyframes burst{from{transform:translate(0,0) scale(1);opacity:1}to{transform:translate(var(--x),var(--y)) scale(.4) rotate(220deg);opacity:0}}
+.lights{position:relative;height:30px;background:var(--cream);overflow:hidden;border-bottom:1px solid var(--line)}
+.lights::before{content:"";position:absolute;left:-2%;right:-2%;top:-14px;height:26px;border-bottom:2px solid #8a6a4f;border-radius:0 0 50% 50%/0 0 100% 100%}
+.lights div{position:absolute;inset:0;display:flex;justify-content:space-around;padding-top:6px}
+.lights i{display:block;width:9px;height:14px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;margin-top:2px;background:var(--c);box-shadow:0 0 10px 2px var(--c);animation:twinkle 2.2s ease-in-out infinite;animation-delay:var(--d)}
+.lights i:nth-child(4n+1){--c:#fbafed}.lights i:nth-child(4n+2){--c:#ffd98a}.lights i:nth-child(4n+3){--c:#b3262e}.lights i:nth-child(4n){--c:#6bbf94}
+.hero{position:relative;overflow:hidden}.hero-inner{position:relative;z-index:1}
+.hsnow{position:absolute;inset:0;pointer-events:none;z-index:0}.hsnow i{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:0;animation:snowfall var(--t) linear infinite;animation-delay:var(--d)}
+.orn{position:absolute;top:0;display:block;transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite;animation-delay:var(--d)}
+.orn::before{content:"";display:block;width:1.5px;height:var(--l);margin:0 auto;background:#65020380}
+.orn b{display:block;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle at 30% 28%,#fff9,transparent 38%),var(--c);box-shadow:inset -3px -4px 8px #0003}
+.orn b::before{content:"";display:block;width:35%;height:4px;margin:-3px auto 0;background:#c9a25a;border-radius:2px}
+.panel{overflow:hidden}
+.countdown{display:inline-flex;align-items:center;gap:8px;background:#fffaf5;color:#650203;border-radius:99px;padding:9px 16px;font-weight:700;font-size:.86rem;margin:0 0 20px;box-shadow:0 8px 20px -14px #650203;animation:up .7s .3s cubic-bezier(.2,.7,.2,1) both}
+.countdown .i{width:17px;height:17px}.countdown strong{font-family:var(--fd);font-size:1.15rem}
+.hero .eyebrow{display:inline-flex;gap:8px;align-items:center}.hero .eyebrow .i{width:16px;height:16px}
+.cf{position:fixed;z-index:50;width:8px;height:12px;border-radius:2px;pointer-events:none;background:var(--c);animation:burst .75s ease-out forwards}
+.xmas{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-weight:700}.xmas .i{width:18px;height:18px;color:var(--pink)}
+.tile .vwrap::after{content:"";position:absolute;left:0;top:0;width:46px;height:46px;background:linear-gradient(135deg,#b3262e 0 50%,transparent 50%);opacity:0;transition:opacity .2s;pointer-events:none}
+@media(max-width:590px){.lights i{width:7px;height:11px}.lights div i:nth-child(even){display:none}}
+
+.dialog#detail{width:min(760px,calc(100% - 28px));overflow:auto}
+.detail{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.gal-wrap{position:relative;min-height:260px;background:var(--soft)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%;aspect-ratio:1/1}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;width:100%;height:100%;min-height:0;object-fit:cover;scroll-snap-align:center;display:block}
+.gal img:nth-child(n+2){object-fit:contain;background:#fff}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fffffff0;color:var(--red);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 3px}
+.gal-nav.prev{left:8px}.gal-nav.next{right:8px}
+.gal-dots{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:7px}
+.gal-dots button{width:8px;height:8px;border-radius:50%;border:0;padding:0;background:#fff;opacity:.7;box-shadow:0 0 0 1px #65020355;cursor:pointer}
+.gal-dots button.on{background:var(--red);opacity:1;transform:scale(1.25)}
+.variants{border-top:1px solid var(--line);padding:14px 19px 18px}
+.variants-title{font-weight:700;color:var(--h);font-size:.9rem;margin-bottom:10px}.variants-title span{color:var(--muted);font-weight:500}
+.variants-row{display:flex;gap:10px;overflow-x:auto;padding:3px 2px 6px;scroll-snap-type:x proximity}
+.variants-row button{flex:0 0 74px;scroll-snap-align:start;border:2px solid var(--line);border-radius:12px;background:#fff;padding:0;cursor:pointer;overflow:hidden;display:flex;flex-direction:column;font:inherit;color:var(--ink);transition:transform .15s,border-color .15s}
+.variants-row button:hover{transform:translateY(-2px);border-color:var(--pink)}
+.variants-row button.on{border-color:var(--red);box-shadow:0 0 0 2px #65020322}
+.variants-row img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.variants-row span{font-size:.68rem;font-weight:700;padding:4px 2px;text-align:center;color:var(--red)}
+@media(max-width:590px){.detail{grid-template-columns:1fr}.gal-wrap{min-height:0}.gal{height:auto}}
+.variants{position:sticky;bottom:0;background:var(--cream);z-index:3;box-shadow:0 -8px 14px -10px #65020340}
+.cchips{position:sticky;top:calc(70px + env(safe-area-inset-top,0px));z-index:15;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:10px 0;margin:0 0 12px;background:var(--cream)}
+.cchips::-webkit-scrollbar{display:none}
+.cchips button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--h);border-radius:99px;padding:8px 14px;min-height:40px;font:600 .84rem Manrope,sans-serif;white-space:nowrap;cursor:pointer}
+.cchips button em{font-style:normal;opacity:.6;margin-left:5px;font-size:.75rem}
+.cchips button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+@media(max-width:780px){.cchips{top:calc(62px + env(safe-area-inset-top,0px));margin-inline:-18px;padding-inline:18px}}
+@media(min-width:901px){.cchips{display:none}}
+.sortsel{min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--h);padding:0 14px;font:600 .85rem Manrope,sans-serif;max-width:100%}
+.totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9;width:46px;height:46px;border-radius:50%;border:0;background:var(--red);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -10px #650203;opacity:0;pointer-events:none;transition:opacity .2s;cursor:pointer}
+.totop.on{opacity:1;pointer-events:auto}
+.vwrap .badge{z-index:2}
+.tile.so .visual img{filter:grayscale(.85);opacity:.6}.tile.so .add{background:#9b8a8e;cursor:not-allowed}.badge.out{background:#302225;color:#fff}.tile.so .price{text-decoration:line-through;opacity:.6}
+.qbanner{background:var(--soft);border-bottom:1px solid var(--line)}.qbanner .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-block:18px;flex-wrap:wrap}.qbanner strong{font-family:var(--fd);font-size:1.25rem;color:var(--h)}.qbanner p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+.quiz{padding:18px 19px 22px}.quiz h3{font-family:var(--fd);color:var(--h);font-size:1.35rem;margin:4px 0 14px}.qstep{color:var(--muted);font-size:.8rem;font-weight:700}.qopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.qopts button{min-height:56px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 12px;font:600 .92rem Manrope,sans-serif;text-align:left;cursor:pointer}.qopts button:hover{border-color:var(--red)}
+.qres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.qres article{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}.qres img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.qres div{padding:8px 10px 10px;display:flex;flex-direction:column;gap:6px;flex:1}.qres h4{margin:0;font-size:.85rem;color:var(--h);line-height:1.25}.qres b{color:var(--h)}.qres .row{display:flex;gap:6px;margin-top:auto}.qres .row button{flex:1;min-height:38px;border-radius:10px;border:1px solid var(--red);background:transparent;color:var(--h);font:700 .78rem Manrope,sans-serif;cursor:pointer}.qres .row button.pri{background:var(--red);color:#fff}.qback{margin-top:14px;background:none;border:0;color:var(--muted);text-decoration:underline;font:600 .85rem Manrope,sans-serif;cursor:pointer;min-height:44px}
+@media(min-width:600px){.qres{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.qopts button{position:relative;padding-right:34px}.qopts button[aria-pressed="true"]{border-color:var(--red);background:var(--soft);color:var(--h)}.qopts button[aria-pressed="true"]::after{content:"";position:absolute;right:12px;top:50%;width:14px;height:7px;border:2.5px solid var(--red);border-top:0;border-right:0;transform:translateY(-70%) rotate(-45deg)}.qhint{color:var(--muted);font-size:.85rem;margin:-8px 0 12px}.qnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}.qnav .qback{margin:0}.qnav .button{min-width:140px}
+.hero-inner{min-height:0;padding-block:36px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@keyframes qshine{0%{background-position:200% 0}100%{background-position:-200% 0}}
+@keyframes qwiggle{0%,60%,100%{transform:rotate(0)}70%{transform:rotate(-14deg)}80%{transform:rotate(12deg)}90%{transform:rotate(-6deg)}}
+@keyframes qpulse{0%{box-shadow:0 0 0 0 #65020355}70%{box-shadow:0 0 0 14px #65020300}100%{box-shadow:0 0 0 0 #65020300}}
+.quizcta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:10px 20px 10px 12px;border:0;border-radius:99px;cursor:pointer;color:#fff;font:800 .95rem Manrope,sans-serif;text-align:left;background:linear-gradient(110deg,#650203 0%,#650203 40%,#b3262e 50%,#650203 60%,#650203 100%);background-size:250% 100%;animation:qshine 3.2s linear infinite,qpulse 2.4s ease-out infinite}
+.quizcta .gift{width:34px;height:34px;border-radius:50%;background:#fbafed;color:#650203;display:grid;place-items:center;flex:none;animation:qwiggle 2.4s ease-in-out infinite}.quizcta .gift .i{width:19px;height:19px}.quizcta small{display:block;font-weight:600;font-size:.74rem;opacity:.85}
+.hero .button.ghost{background:transparent;color:#650203;border-color:#650203}
+@media(max-width:590px){.hero .panel{display:none}.hero-inner{padding-block:22px 24px;gap:0}.hero h1{font-size:clamp(2.2rem,10vw,3rem);margin:10px 0 10px}.hero p{font-size:.95rem;margin:0 0 12px}.countdown{margin:0 0 12px;padding:7px 13px;font-size:.8rem}.hero br{display:none}.quizcta{width:100%}.hero .button.ghost{width:100%}}
+@media(max-width:590px){.gal{height:min(40dvh,330px);aspect-ratio:auto}.gal-wrap{min-height:0}.detail-copy{padding:14px 18px}.detail-copy h2{font-size:1.4rem;margin:4px 0 8px}.variants{padding:10px 14px 12px}.variants-title{margin-bottom:6px}.variants-row button{flex-basis:64px}}
+
+.feria{margin-block:28px 8px}
+.feria-card{position:relative;overflow:hidden;background:var(--red);color:#fff0f6;border-radius:28px;padding:clamp(26px,5vw,48px);display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center;box-shadow:0 18px 40px -22px #650203aa}
+.feria-card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,#fbafed55,transparent 45%),radial-gradient(circle at 5% 100%,#fbafed33,transparent 40%);pointer-events:none}
+.feria-lights{position:absolute;left:0;right:0;top:0;height:14px;background:radial-gradient(circle at 10px 7px,#fbafed 3.5px,transparent 4px) 0 0/28px 14px repeat-x,radial-gradient(circle at 24px 7px,#fff7c2 3.5px,transparent 4px) 0 0/28px 14px repeat-x;opacity:.9;animation:twinkle 2.4s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.45}}
+.orn{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,#fff 0 8%,#fbafed 9% 60%,#e58ad6);box-shadow:0 6px 12px #0003;animation:sway 5s ease-in-out infinite;transform-origin:50% -40px}
+.orn::before{content:"";position:absolute;left:50%;top:-34px;width:1px;height:34px;background:#fbafedaa}
+.orn.o1{width:34px;height:34px;right:9%;top:30px}.orn.o2{width:22px;height:22px;right:22%;top:18px;animation-delay:-1.5s;background:radial-gradient(circle at 32% 30%,#fff 0 8%,#fffaf5 9% 60%,#e8d9cc)}.orn.o3{width:26px;height:26px;right:3%;top:90px;animation-delay:-3s}
+@keyframes sway{50%{transform:rotate(7deg)}}
+.feria-copy{position:relative}.feria-eyebrow{font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;font-weight:900;color:var(--pink);margin-bottom:12px}
+.feria h2{font-size:clamp(1.9rem,5vw,3.2rem);line-height:.98;letter-spacing:-.05em;margin:0 0 14px;color:#fff}
+.feria p{line-height:1.55;max-width:46ch;color:#ffe3f0;margin:0 0 20px}
+.feria-actions{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+.feria .button{background:var(--pink);color:var(--red)}.feria .button:hover{filter:brightness(1.05)}
+.feria-map{color:#fff;font-weight:800;font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
+.feria-days{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.day{background:var(--cream);color:var(--red);border-radius:18px;padding:14px 6px;text-align:center;display:flex;flex-direction:column;gap:2px;box-shadow:0 10px 18px -12px #0006}
+.day:nth-child(2){background:var(--pink);transform:translateY(-8px)}
+.day small{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;font-weight:900}.day strong{font-size:clamp(2rem,6vw,2.8rem);line-height:1;letter-spacing:-.06em;font-weight:950}.day span{font-size:.66rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:760px){.feria-card{grid-template-columns:1fr;padding-top:38px}.orn.o1{right:6%}.feria-days{margin-top:6px}}
+@media(prefers-reduced-motion:reduce){.orn,.feria-lights{animation:none}}
+.feria-place{font-weight:800;color:var(--pink);margin:-4px 0 14px;font-size:.95rem}
+.feria-place{display:none}
+.maps{position:relative;margin:0 0 18px;max-width:420px}
+.maps summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;background:#ffffff1c;border:1px solid #fbafed88;border-radius:16px;padding:11px 14px;color:#fff;transition:background .2s}
+.maps summary::-webkit-details-marker{display:none}.maps summary:hover,.maps[open] summary{background:#ffffff2e}
+.maps .pin{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pink);color:var(--red);flex:none}.maps .pin .i{width:18px;height:18px}
+.maps .addr{display:flex;flex-direction:column;line-height:1.2;flex:1}.maps .addr strong{font-size:.95rem;font-weight:850}.maps .addr small{font-size:.72rem;color:#ffd3ec;margin-top:2px}
+.maps .chev{transition:transform .2s;color:var(--pink)}.maps[open] .chev{transform:rotate(180deg)}
+.maps-menu{display:grid;gap:8px;margin-top:8px}
+.maps-menu a{display:block;text-align:center;text-decoration:none;font-weight:850;font-size:.92rem;padding:12px 14px;border-radius:14px;background:var(--cream);color:var(--red);box-shadow:0 8px 16px -12px #0007}
+.maps-menu a:hover{background:var(--pink)}
+</style>
+</head>
+<body>
+<div class="topline">Feria navideña 18, 19 y 20 de diciembre · Containers de Sarchí · Entrega inmediata en Naranjo, Sarchí y Palmares</div>
+<div class="lights" aria-hidden="true"><div id="bulbs"></div></div>
+<header class="head" id="inicio"><div class="nav wrap">
+<a class="wordmark" href="#inicio" aria-label="Cero Ocho, inicio">CERO OCHO</a>
+<nav class="links" aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre Cero Ocho</a><a href="#preguntas">Preguntas</a><a href="https://www.instagram.com/shopping08cr" target="_blank" rel="noopener" style="display:inline-flex;gap:6px;align-items:center"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8"/></svg>Instagram</a></nav>
+<div class="nav-actions"><button class="button" id="open-bag" type="button" aria-label="Abrir bolsa, 0 productos"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="lbl">Mi bolsa</span> <span id="bag-count" class="count" aria-hidden="true">0</span></button></div>
+</div></header>
+<main>
+<section class="hero"><div class="hsnow" id="hsnow" aria-hidden="true"></div><div class="hero-inner wrap">
+<div><div class="eyebrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l5 6h-3l4 5h-4l3 4H7l3-4H6l4-5H7z"/><path d="M12 18v3"/></svg>Catálogo de Navidad</div><h1>Regalitos<span>que amamos.</span></h1><p class="lede">Dulces, velas y detalles para completar tus regalos. Armá tu bolsa y pedila por WhatsApp.</p><div class="countdown" id="countdown" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l5 6h-3l4 5h-4l3 4H7l3-4H6l4-5H7z"/><path d="M12 18v3"/></svg><span id="cd-text"></span></div><br><div class="hero-ctas"><button class="quizcta" type="button" id="hero-quiz"><span class="gift"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7c-1-3-5-4-5-1.5S10 7 12 7zm0 0c1-3 5-4 5-1.5S14 7 12 7z"/></svg></span><span>¿No sabés qué regalar?<small>Hacé el test y te sugerimos</small></span></button><a class="button ghost" href="#catalogo">Explorar catálogo<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<div class="panel" aria-hidden="true"><div class="snow"><i></i><i></i><i></i><i></i><i></i><i></i></div><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.2 6.3L20.5 10l-6.3 1.7L12 18l-2.2-6.3L3.5 10l6.3-1.7z"/></svg><svg class="spark two" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2l2.2 6.3L20.5 10l-6.3 1.7L12 18l-2.2-6.3L3.5 10l6.3-1.7z"/></svg><b>CERO<br>OCHO</b><span class="orn" style="left:5%;--l:18px;--s:22px;--c:#b3262e;--d:0s"><b></b></span><span class="orn" style="left:13%;--l:40px;--s:18px;--c:#fffaf5;--d:-1.2s"><b></b></span><span class="orn" style="left:91%;--l:22px;--s:22px;--c:#650203;--d:-0.6s"><b></b></span><span class="orn" style="left:83%;--l:44px;--s:17px;--c:#fffaf5;--d:-2s"><b></b></span><div class="chips"><span>Entrega inmediata</span><span>Naranjo · Sarchí · Palmares</span></div></div>
+</div></section>
+<div class="ribbon" aria-hidden="true"><div class="track"><div><span>Dulces</span><b>·</b><span>Velas</span><b>·</b><span>Regalitos</span><b>·</b><span>Cuidado personal</span><b>·</b><span>Pilates</span><b>·</b></div><div><span>Dulces</span><b>·</b><span>Velas</span><b>·</b><span>Regalitos</span><b>·</b><span>Cuidado personal</span><b>·</b><span>Pilates</span><b>·</b></div></div></div>
+<section class="feria wrap reveal" id="feria" aria-labelledby="feria-title"><div class="feria-card">
+<div class="feria-lights" aria-hidden="true"></div>
+<span class="orn o1" aria-hidden="true"></span><span class="orn o2" aria-hidden="true"></span><span class="orn o3" aria-hidden="true"></span>
+<div class="feria-copy"><div class="feria-eyebrow">✦ Feria navideña ✦</div>
+<h2 id="feria-title">Nos vemos en los Containers de Sarchí.</h2><details class="maps" id="maps"><summary><span class="pin"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><span class="addr"><strong>Bulevar Plaza Sarchí, Sarchí Sur</strong><small>Tocá para abrir el mapa</small></span><span class="chev" aria-hidden="true">▾</span></summary><div class="maps-menu"><a href="https://maps.app.goo.gl/DBqakmUmCrbdEh8e8" target="_blank" rel="noopener">Abrir en Google Maps</a><a href="https://waze.com/ul/hd1u12gd4c" target="_blank" rel="noopener">Abrir en Waze</a></div></details>
+<p>Cero Ocho va a estar en la feria con todo lo del catálogo y mucho más. No vamos solas: habrá otras marcas, así que es el lugar perfecto para encontrar todos tus regalos en un solo paseo.</p>
+<div class="feria-actions"><a class="button" href="https://www.instagram.com/shopping08cr" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8"/></svg>Seguinos en Instagram</a></div></div>
+<div class="feria-days" role="list" aria-label="Fechas de la feria"><div class="day" role="listitem"><small>Viernes</small><strong>18</strong><span>Diciembre</span></div><div class="day" role="listitem"><small>Sábado</small><strong>19</strong><span>Diciembre</span></div><div class="day" role="listitem"><small>Domingo</small><strong>20</strong><span>Diciembre</span></div></div>
+</div></section>
+<section class="catalog wrap" id="catalogo" aria-labelledby="catalog-title">
+<div class="section-heading reveal"><div><div class="eyebrow accent">Explorá por categoría</div><h2 id="catalog-title">La vitrina.</h2></div><p>Usá los filtros para encontrar lo tuyo. Piezas limitadas: escribinos para confirmar disponibilidad y tallas. Los productos con “Consultar” no tienen precio publicado.</p></div>
+<div class="tools"><label class="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="query" type="search" aria-label="Buscar productos" placeholder="Buscar en la vitrina"></label><button class="button secondary" id="open-filters" type="button" aria-expanded="false" aria-controls="side"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg>Filtros</button><select class="sortsel" id="sort" aria-label="Ordenar productos"><option value="dest">Destacados</option><option value="new">Nuevos primero</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option></select><p class="result" id="result-count" aria-live="polite"></p></div>
+<div class="cchips" id="cchips" role="toolbar" aria-label="Categorías"></div><div class="shop"><aside class="side" id="side" aria-label="Filtros"></aside><div><div class="active" id="active"></div><div id="product-grid" class="grid"></div></div></div>
+</section>
+<section class="about reveal" id="sobre"><div class="about-grid wrap"><div><div class="eyebrow accent">Sobre Cero Ocho</div><h2>Detalles que se regalan.</h2></div><div><p>Cero Ocho reúne productos para regalar y para el día a día. Estas son las novedades navideñas: todo ya está en Costa Rica y se entrega de inmediato.</p><a class="button secondary" href="#catalogo">Ver la vitrina<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></section>
+<section class="faq wrap reveal" id="preguntas"><div class="faq-grid"><div><div class="eyebrow accent">Antes de comprar</div><h2>Preguntas.</h2></div><div>
+<details><summary>¿Cómo hago mi pedido?</summary><p>Agregá lo que te guste a tu bolsa y tocá “Pedir por WhatsApp”: se abre un mensaje con tu selección listo para enviar.</p></details>
+<details><summary>¿Hacen entregas?</summary><p>Sí. Entrega inmediata en Naranjo, Sarchí y Palmares, y envíos por correo a todo el país.</p></details>
+<details><summary>¿Qué significa “Consultar”?</summary><p>Que el precio aún no está publicado. Escribinos y te lo confirmamos junto con la disponibilidad.</p></details>
+</div></div></section>
+</main>
+<footer class="footer"><div class="footer-row wrap"><div><strong>CERO OCHO</strong><p class="xmas"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l5 6h-3l4 5h-4l3 4H7l3-4H6l4-5H7z"/><path d="M12 18v3"/></svg>Feliz Navidad de parte de Cero Ocho</p><p>Catálogo de Navidad 2026 · Sarchí, Costa Rica.</p></div><div style="display:flex;gap:18px;flex-wrap:wrap"><a href="https://www.instagram.com/shopping08cr" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".8"/></svg>@shopping08cr</a><a href="#inicio">Volver arriba<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div></div></footer>
+<dialog class="dialog sheet" id="bag" aria-labelledby="bag-title"><div class="dialog-header"><strong id="bag-title">Mi bolsa</strong><form method="dialog"><button class="icon-button" aria-label="Cerrar bolsa"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div><div class="sheet-content" id="bag-content"></div></dialog>
+<dialog class="dialog" id="detail" aria-label="Detalle del producto"><div class="dialog-header"><strong>Detalle del producto</strong><form method="dialog"><button class="icon-button" aria-label="Cerrar detalle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div><div id="detail-content"></div></dialog>
+<dialog class="dialog" id="quiz" aria-label="Test de regalos"><div class="dialog-header"><strong>Encontrá el regalo</strong><form method="dialog"><button class="icon-button" aria-label="Cerrar test"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div><div class="quiz" id="quiz-body"></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>
+'use strict';
+const PRODUCTS = [{"cat":"Adviento y sets de regalo","fam":"sets","famLabel":"Sets de belleza","id":"p5203","img":"img/p5203_0.jpg","name":"Set con estuche peludo rosa","note":"","num":14500,"price":"₡14.500"},{"cat":"Adviento y sets de regalo","fam":"vs","famLabel":"Sets Victoria’s Secret","id":"p9321","img":"img/p9321_0.jpg","imgs":["img/p9321_1.jpg"],"name":"Set Victoria's Secret Very Sexy Night (mujer)","note":"Mini perfume + crema corporal 100 ml","num":10000,"price":"₡10.000"},{"cat":"Adviento y sets de regalo","fam":"vs","famLabel":"Sets Victoria’s Secret","id":"p9322","img":"img/p9322_0.jpg","imgs":["img/p9322_1.jpg"],"name":"Set Victoria's Secret VS Him Platinum azul (masculino)","note":"Mini perfume + loción corporal 100 ml","num":10000,"price":"₡10.000"},{"cat":"Adviento y sets de regalo","fam":"vs","famLabel":"Sets Victoria’s Secret","id":"p9323","img":"img/p9323_0.jpg","imgs":["img/p9323_1.jpg"],"name":"Set Victoria's Secret Daring (unisex)","note":"Mini perfume + crema corporal · notas de bergamota, musgo de roble y ámbar","num":10000,"price":"₡10.000"},{"cat":"Adviento y sets de regalo","fam":"vs","famLabel":"Sets Victoria’s Secret","id":"p9324","img":"img/p9324_0.jpg","imgs":["img/p9324_1.jpg"],"name":"Set Victoria's Secret Heavenly","note":"Mini perfume + crema corporal 100 ml","num":10000,"price":"₡10.000"},{"cat":"Adviento y sets de regalo","fam":"vs","famLabel":"Sets Victoria’s Secret","id":"p9325","img":"img/p9325_0.jpg","imgs":["img/p9325_1.jpg"],"name":"Set Victoria's Secret VS Him Platinum negro (masculino)","note":"Mini perfume + loción corporal 100 ml","num":10000,"price":"₡10.000"},{"cat":"Velas y aromas","fam":"vela","famLabel":"Velas","id":"p9111","img":"img/p9111_0.jpg","imgs":["img/p9111_1.jpg"],"name":"Vela 3 mechas Wrapped in Velvet","note":"Bath & Body Works","num":15000,"price":"₡15.000"},{"cat":"Velas y aromas","fam":"vela","famLabel":"Velas","id":"p9112","img":"img/p9112_0.jpg","imgs":["img/p9112_1.jpg"],"name":"Vela 3 mechas Under the Christmas Tree","note":"Bath & Body Works","num":15000,"price":"₡15.000"},{"cat":"Velas y aromas","fam":"vela","famLabel":"Velas","id":"p9113","img":"img/p9113_0.jpg","imgs":["img/p9113_1.jpg"],"name":"Vela 3 mechas Sugared Snickerdoodle","note":"Bath & Body Works","num":15000,"price":"₡15.000"},{"cat":"Velas y aromas","fam":"vela","famLabel":"Velas","id":"p9307","img":"img/p9307_0.jpg","imgs":["img/p9307_1.jpg"],"name":"Vela Bath & Body Works Wrapped in Velvet","note":"Soy wax blend · tapa metálica","num":10000,"price":"₡10.000"},{"cat":"Velas y aromas","fam":"vela","famLabel":"Velas","id":"p9319","img":"img/p9319_0.jpg","imgs":["img/p9319_1.jpg"],"name":"Vela Bath & Body Works Fresh Balsam","note":"Soy wax blend · tapa blanca","num":10000,"price":"₡10.000"},{"cat":"Velas y aromas","fam":"vela","famLabel":"Velas","id":"p9320","img":"img/p9320_0.jpg","imgs":["img/p9320_1.jpg"],"name":"Vela Bath & Body Works The Perfect Christmas","note":"Soy wax blend · tapa blanca","num":10000,"price":"₡10.000"},{"cat":"Dulces y detalles","id":"p5186","img":"img/p5186_0.jpg","name":"Sour Patch navideños","note":"","num":3500,"price":"₡3.500"},{"cat":"Dulces y detalles","id":"p5188","img":"of/peeps.jpg","imgs":["img/p5188_1.jpg"],"name":"Peeps en forma de árbol","note":"","num":3000,"price":"₡3.000"},{"cat":"Dulces y detalles","id":"p5189","img":"img/p5189_0.jpg","name":"Reese’s navideños","note":"Cremosos por dentro","num":3500,"price":"₡3.500"},{"cat":"Dulces y detalles","id":"p5211","img":"img/p5211_0.jpg","name":"Hershey’s Kisses del Grinch","note":"","num":6500,"price":"₡6.500"},{"cat":"Dulces y detalles","fam":"lata","famLabel":"Latas y cajas de dulces","id":"p5192","img":"img/p5192_0.jpg","name":"Lata navideña de Reese’s","note":"","num":8500,"price":"₡8.500"},{"cat":"Dulces y detalles","fam":"lata","famLabel":"Latas y cajas de dulces","id":"p5193","img":"img/p5193_0.jpg","name":"Lata navideña de Hershey’s","note":"","num":0,"price":"Consultar"},{"cat":"Dulces y detalles","id":"p5194","img":"img/p5194_0.jpg","name":"Kit de casita de jengibre","note":"La cajita trae todo para decorar","num":10000,"price":"₡10.000"},{"cat":"Dulces y detalles","fam":"bols","famLabel":"Bolsitas de dulces","id":"p5217","img":"img/p5217_0.jpg","name":"Bolsitas de dulces navideños mixtas","note":"Para probarlos todos","num":3500,"price":"₡3.500"},{"cat":"Dulces y detalles","fam":"bols","famLabel":"Bolsitas de dulces","id":"p5224","img":"img/p5224_0.jpg","name":"Bolsita personalizada","note":"Gel de Bath & Body, lip tint de péptidos y mini cake de árbol","num":5000,"price":"₡5.000"},{"cat":"Dulces y detalles","fam":"lata","famLabel":"Latas y cajas de dulces","id":"p9101","img":"img/p9101_0.jpg","imgs":["img/p9101_1.jpg"],"name":"Caja de metal Reese’s navideña","note":"","num":4000,"price":"₡4.000"},{"cat":"Dulces y detalles","fam":"lata","famLabel":"Latas y cajas de dulces","id":"p9102","img":"img/p9102_0.jpg","imgs":["img/p9102_1.jpg"],"name":"Caja de metal Hershey’s Cookies ’n’ Creme","note":"","num":0,"price":"Consultar"},{"cat":"Dulces y detalles","id":"p9103","img":"img/p9103_0.jpg","imgs":["img/p9103_1.jpg"],"name":"Sartén Smore Cookie","note":"Incluye sartén y mezcla de galleta","num":8500,"price":"₡8.500"},{"cat":"Dulces y detalles","id":"p9104","img":"img/p9104_0.jpg","imgs":["img/p9104_1.jpg"],"name":"Sartén de chocolate estilo Dubai","note":"Incluye sartén y mezcla de galleta","num":8500,"price":"₡8.500"},{"cat":"Dulces y detalles","fam":"bols","famLabel":"Bolsitas de dulces","id":"p9105","img":"img/p9105_0.jpg","imgs":["img/p9105_1.jpg"],"name":"Bolsita de dulces: gorro de Santa","note":"Dulces navideños mixtos","num":3500,"price":"₡3.500"},{"cat":"Dulces y detalles","fam":"bols","famLabel":"Bolsitas de dulces","id":"p9106","img":"img/p9106_0.jpg","imgs":["img/p9106_1.jpg"],"name":"Bolsita de dulces: globo de nieve","note":"Dulces navideños mixtos","num":3500,"price":"₡3.500"},{"cat":"Cuidado personal","id":"p5185","img":"img/p5185_0.jpg","name":"Osito con 3 cremas corporales","note":"","num":16500,"price":"₡16.500"},{"cat":"Cuidado personal","id":"p5190","img":"img/p5190_0.jpg","name":"Body wash en espuma","note":"Sale como crema chantilly","num":12500,"price":"₡12.500"},{"cat":"Cuidado personal","id":"p5191","img":"img/p5191_0.jpg","name":"Body wash Cookie y Vainilla","note":"","num":0,"price":"Consultar"},{"cat":"Cuidado personal","fam":"sets","famLabel":"Sets de belleza","id":"p5210","img":"img/p5210_0.jpg","name":"Set de glosses","note":"","num":12500,"price":"₡12.500"},{"cat":"Cuidado personal","id":"p5235","img":"img/p5235_0.jpg","name":"Set Glow & Go","note":"","num":10500,"price":"₡10.500"},{"cat":"Cuidado personal","fam":"eos","famLabel":"Productos eos","id":"p9001","img":"of/eos-toasted.jpg","imgs":["img/p9001_1.jpg"],"name":"Loción corporal eos Toasted Marshmallow","note":"24H Moisture, 473 ml","num":12000,"price":"₡12.000"},{"cat":"Cuidado personal","fam":"eos","famLabel":"Productos eos","id":"p9002","img":"of/eos-pistachio.jpg","imgs":["img/p9002_1.jpg"],"name":"Loción corporal eos Crème de Pistachio","note":"24H Moisture, 473 ml","num":12000,"price":"₡12.000"},{"cat":"Cuidado personal","fam":"eos","famLabel":"Productos eos","id":"p9003","img":"of/eos-strawberry.jpg","imgs":["img/p9003_1.jpg"],"name":"Body wash eos Strawberry Dream","note":"Cashmere, pH balanceado, 473 ml","num":12000,"price":"₡12.000"},{"cat":"Cuidado personal","fam":"eos","famLabel":"Productos eos","id":"p9004","img":"of/eos-champagne.jpg","imgs":["img/p9004_1.jpg"],"name":"Body wash eos Pink Champagne","note":"Cashmere, pH balanceado, 473 ml","num":12000,"price":"₡12.000"},{"cat":"Cuidado personal","fam":"vs","famLabel":"Sets Victoria’s Secret","id":"p9121","img":"img/p9121_0.jpg","imgs":["img/p9121_1.jpg"],"name":"Set Victoria’s Secret Shimmer","note":"4 mini mists con brillo","num":24000,"price":"₡24.000"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9122","img":"img/p9122_0.jpg","imgs":["img/p9122_1.jpg"],"name":"Mist para cabello y cuerpo PINK Pineapple","note":"","num":12500,"price":"₡12.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9123","img":"img/p9123_0.jpg","imgs":["img/p9123_1.jpg"],"name":"Mist Victoria’s Secret Tease Strawberry Bisou","note":"","num":12500,"price":"₡12.500"},{"cat":"Cuidado personal","fam":"eos","famLabel":"Productos eos","id":"p9124","img":"of/eos-shave.jpg","imgs":["img/p9124_1.jpg","img/p9124_2.jpg"],"name":"Aceite para depilar eos Pink Champagne","note":"Shave oil con cashmere","num":10500,"price":"₡10.500"},{"cat":"Cuidado personal","fam":"dove","famLabel":"Jabones Dove","id":"p9125","img":"img/p9125_0.jpg","imgs":["img/p9125_1.jpg"],"name":"Jabón de manos Dove Winter Berry","note":"Edición limitada","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"dove","famLabel":"Jabones Dove","id":"p9126","img":"img/p9126_0.jpg","imgs":["img/p9126_1.jpg"],"name":"Jabón de manos Dove Sugar Cookie","note":"Edición limitada","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"gel","famLabel":"Geles antibacteriales","id":"p9127","img":"img/p9127_0.jpg","imgs":["img/p9127_1.jpg"],"name":"Gel antibacterial Pink Peach Blossom","note":"White Barn · PocketBac","num":2000,"price":"₡2.000"},{"cat":"Cuidado personal","fam":"gel","famLabel":"Geles antibacteriales","id":"p9128","img":"img/p9128_0.jpg","imgs":["img/p9128_1.jpg"],"name":"Gel antibacterial Champagne Toast","note":"White Barn · PocketBac","num":2000,"price":"₡2.000"},{"cat":"Cuidado personal","fam":"gel","famLabel":"Geles antibacteriales","id":"p9129","img":"img/p9129_0.jpg","imgs":["img/p9129_1.jpg"],"name":"Gel antibacterial Fresh Rainfall","note":"White Barn · PocketBac","num":2000,"price":"₡2.000"},{"cat":"Cuidado personal","id":"p9130","img":"img/p9130_0.jpg","imgs":["img/p9130_1.jpg"],"name":"Bolita rosa de kit de labios NYC","note":"Máscara y exfoliante para labios","num":5000,"price":"₡5.000"},{"cat":"Cuidado personal","id":"p9131","img":"img/p9131_0.jpg","imgs":["img/p9131_1.jpg"],"name":"Lip oil corazón Vanilla Cupcake","note":"","num":4500,"price":"₡4.500"},{"cat":"Cuidado personal","id":"p9132","img":"img/p9132_0.jpg","imgs":["img/p9132_1.jpg"],"name":"Máscara de pestañas transparente The Ordinary","note":"Lash Curl Finisher","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9202","img":"img/p9202_0.jpg","imgs":["img/p9202_1.jpg"],"name":"Mist Holler and Glow Hawaii Heat 02 Vanilla","note":"Body & hair mist · 240 ml · dupe Sol de Janeiro","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9203","img":"img/p9203_0.jpg","imgs":["img/p9203_1.jpg"],"name":"Mist Holler and Glow Call Cruise 05 Patchouli","note":"Body & hair mist · 240 ml · dupe Sol de Janeiro","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9204","img":"img/p9204_0.jpg","imgs":["img/p9204_1.jpg"],"name":"Mist Holler and Glow Ibiza Soul 04 Cherry Blossom","note":"Body & hair mist · 240 ml · dupe Sol de Janeiro","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","id":"p9205","img":"img/p9205_0.jpg","imgs":["img/p9205_1.jpg"],"name":"Perfume Escada Flor del Sol edición limitada","note":"Eau de toilette · 50 ml","num":25000,"price":"₡25.000"},{"cat":"Cuidado personal","fam":"gom","famLabel":"Gomitas","id":"p9206","img":"of/natures-bounty.jpg","imgs":["img/p9206_1.jpg","img/p9206_2.jpg"],"name":"Gomitas Nature’s Bounty biotina cabello, piel y uñas","note":"90 gomitas · sabor fresa","num":12500,"price":"₡12.500"},{"cat":"Cuidado personal","fam":"splash","famLabel":"Splash Bath & Body Works","id":"p9207","img":"img/p9207_0.jpg","imgs":["img/p9207_1.jpg"],"name":"Splash Bath & Body Works Vanilla Bean Noel","note":"Fine fragrance mist · 236 ml · edición navideña","num":10500,"price":"₡10.500"},{"cat":"Cuidado personal","fam":"splash","famLabel":"Splash Bath & Body Works","id":"p9208","img":"img/p9208_0.jpg","imgs":["img/p9208_1.jpg"],"name":"Splash Bath & Body Works Among the Clouds","note":"Fine fragrance mist · 236 ml","num":10500,"price":"₡10.500"},{"cat":"Cuidado personal","fam":"splash","famLabel":"Splash Bath & Body Works","id":"p9209","img":"img/p9209_0.jpg","imgs":["img/p9209_1.jpg"],"name":"Splash Bath & Body Works Cucumber Melon","note":"Fine fragrance mist · 236 ml","num":10500,"price":"₡10.500"},{"cat":"Cuidado personal","id":"p9310","img":"img/p9310_0.jpg","imgs":["img/p9310_1.jpg"],"name":"Set Vitamina C y Niacinamida crema y sérum","note":"Crema hidratante + sérum · 60 ml c/u","num":14000,"price":"₡14.000"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9311","img":"img/p9311_0.jpg","imgs":["img/p9311_1.jpg"],"name":"Mist PINK Crème Vanilla & Dream","note":"Body mist · 250 ml","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9312","img":"img/p9312_0.jpg","imgs":["img/p9312_1.jpg"],"name":"Mist PINK Apple Crisp","note":"Body mist · 250 ml","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9313","img":"img/p9313_0.jpg","imgs":["img/p9313_1.jpg"],"name":"Mist PINK Cinnamon Drizzle","note":"Body mist · 250 ml","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9314","img":"img/p9314_0.jpg","imgs":["img/p9314_1.jpg"],"name":"Mist PINK Crème Warm & Cozy","note":"Body mist · 250 ml","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9315","img":"img/p9315_0.jpg","imgs":["img/p9315_1.jpg"],"name":"Mist PINK On Vacation Warm & Cozy","note":"Body mist · 250 ml","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"mist","famLabel":"Body mists","id":"p9316","img":"img/p9316_0.jpg","imgs":["img/p9316_1.jpg"],"name":"Mist PINK Buttery Sugary","note":"Body mist · 250 ml","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","id":"p9317","img":"img/p9317_0.jpg","imgs":["img/p9317_1.jpg"],"name":"Vaseline Sunlit Glow gel oil","note":"Vanilla cocoa · 200 ml","num":10500,"price":"₡10.500"},{"cat":"Cuidado personal","id":"p9318","img":"img/p9318_0.jpg","imgs":["img/p9318_1.jpg"],"name":"Colgate Wisp mini cepillos 24 unidades","note":"MaxFresh menta · sin agua","num":9000,"price":"₡9.000"},{"cat":"Cuidado personal","fam":"gom","famLabel":"Gomitas","id":"p9331","img":"img/p9331_0.jpg","imgs":["img/p9331_1.jpg"],"name":"Gomitas Olly Undeniable Beauty cabello, piel y uñas","note":"60 gomitas · sabor Grapefruit Glam","num":12000,"price":"₡12.000"},{"cat":"Cozy y accesorios","fam":"pan","famLabel":"Pantuflas","id":"p5196","img":"img/p5196_0.jpg","name":"Pantuflas de peluche","note":"Tallas 7 y 8; la 7 sirve para talla 6","num":16500,"price":"₡16.500"},{"cat":"Cozy y accesorios","id":"p5212","img":"img/p5212_0.jpg","name":"Bolso de peluche rosa","note":"","num":10500,"price":"₡10.500"},{"cat":"Cozy y accesorios","id":"p5215","img":"img/p5215_0.jpg","name":"Esponjas Scrub Daddy y Mommy","note":"","num":3800,"price":"₡3.800"},{"cat":"Cozy y accesorios","fam":"med","famLabel":"Medias","id":"p5233","img":"img/p5233_0.jpg","name":"Medias de pilates con cerezas y lazo","note":"2 pares, antideslizantes","num":8500,"price":"₡8.500"},{"cat":"Cozy y accesorios","fam":"med","famLabel":"Medias","id":"p5227","img":"img/p5227_0.jpg","name":"Medias grip para pilates","note":"Paquete de 2 pares, talla única","num":8500,"price":"₡8.500"},{"cat":"Cozy y accesorios","fam":"med","famLabel":"Medias","id":"p5230","img":"img/p5230_0.jpg","name":"Medias French Connection","note":"100% algodón orgánico, talla S","num":9000,"price":"₡9.000"},{"cat":"Cozy y accesorios","fam":"med","famLabel":"Medias","id":"p5232","img":"img/p5232_0.jpg","name":"Medias Franco Sarto","note":"6 pares, mezcla de algodón, talla 4-10","num":10500,"price":"₡10.500"},{"cat":"Cozy y accesorios","fam":"med","famLabel":"Medias","id":"p5229","img":"img/p5229_0.jpg","name":"Medias adidas unisex","note":"6 pares, talla L (mujer 10-13, hombre 8-12)","num":12000,"price":"₡12.000"},{"cat":"Cozy y accesorios","fam":"med","famLabel":"Medias","id":"p5231","img":"img/p5231_0.jpg","name":"Medias New Balance","note":"8 pares, talla de mujer 6-10","num":12000,"price":"₡12.000"},{"cat":"Cozy y accesorios","id":"p9201","img":"img/p9201_0.jpg","imgs":["img/p9201_1.jpg"],"name":"Lonchera print con 2 containers y bloc para frío","note":"Set de 4 piezas · lonchera térmica","num":16500,"price":"₡16.500"},{"cat":"Cozy y accesorios","fam":"bolsa","famLabel":"Bolsas reutilizables","id":"p9301","img":"img/p9301_0.jpg","imgs":["img/p9301_1.jpg"],"name":"Bolsa reutilizable floral vino","note":"Bolsa para súper o feria","num":3500,"price":"₡3.500"},{"cat":"Cozy y accesorios","fam":"bolsa","famLabel":"Bolsas reutilizables","id":"p9302","img":"img/p9302_0.jpg","imgs":["img/p9302_1.jpg"],"name":"Bolsa reutilizable cangrejos","note":"Bolsa para súper o feria","num":3500,"price":"₡3.500"},{"cat":"Cozy y accesorios","fam":"bolsa","famLabel":"Bolsas reutilizables","id":"p9303","img":"img/p9303_0.jpg","imgs":["img/p9303_1.jpg"],"name":"Bolsa reutilizable perrito salchicha","note":"Bolsa para súper o feria","num":3500,"price":"₡3.500"},{"cat":"Cozy y accesorios","fam":"bolsa","famLabel":"Bolsas reutilizables","id":"p9304","img":"img/p9304_0.jpg","imgs":["img/p9304_1.jpg"],"name":"Bolsa reutilizable Halloween con perritos","note":"Bolsa para súper o feria","num":3500,"price":"₡3.500"},{"cat":"Cozy y accesorios","id":"p9305","img":"img/p9305_0.jpg","imgs":["img/p9305_1.jpg"],"name":"Bolso de chaquira y lentejuelas naranja","note":"Bolso de hombro · forro satinado","num":16500,"price":"₡16.500"},{"cat":"Cozy y accesorios","fam":"pan","famLabel":"Pantuflas","id":"p9306","img":"img/p9306_0.jpg","imgs":["img/p9306_1.jpg"],"name":"Pantuflas rosa con lazos talla 7 y 8","note":"La talla 7 puede funcionar para 6","num":15000,"price":"₡15.000"},{"cat":"Botellas y termos","fam":"bot","famLabel":"Botellas y termos","id":"p9151","img":"img/p9151_0.jpg","imgs":["img/p9151_1.jpg"],"name":"YETI Rambler 26 oz","note":"Color vino","num":35000,"price":"₡35.000"},{"cat":"Botellas y termos","fam":"bot","famLabel":"Botellas y termos","id":"p9152","img":"img/p9152_0.jpg","imgs":["img/p9152_1.jpg"],"name":"YETI Rambler Jr 12 oz naranja","note":"Botella para niños","num":25000,"price":"₡25.000"},{"cat":"Botellas y termos","fam":"bot","famLabel":"Botellas y termos","id":"p9153","img":"img/p9153_0.jpg","imgs":["img/p9153_1.jpg"],"name":"YETI Rambler Jr 12 oz verde","note":"Botella para niños","num":25000,"price":"₡25.000"},{"cat":"Botellas y termos","fam":"bot","famLabel":"Botellas y termos","id":"p9154","img":"img/p9154_0.jpg","imgs":["img/p9154_1.jpg"],"name":"Botella Ozark Trail 40 oz","note":"Frío y caliente","num":26000,"price":"₡26.000"},{"cat":"Botellas y termos","fam":"bot","famLabel":"Botellas y termos","id":"p9155","img":"img/p9155_0.jpg","imgs":["img/p9155_1.jpg"],"name":"Botella Owala 32 oz rosa","note":"Con pajilla integrada","num":35000,"price":"₡35.000"},{"cat":"Botellas y termos","fam":"bot","famLabel":"Botellas y termos","id":"p9156","img":"img/p9156_0.jpg","imgs":["img/p9156_1.jpg"],"name":"Botella Owala edición limitada","note":"Estampado vaca","num":36000,"price":"₡36.000"},{"cat":"Para quien entrena","id":"p5239","img":"img/p5239_0.jpg","name":"Proteína en sobres Clean Simple Eats","note":"Coco, menta chocolate, vainilla y chocolate con maní","num":2500,"price":"₡2.500"},{"cat":"Para quien entrena","id":"p5242","img":"img/p5242_0.jpg","name":"Barras proteicas YMMY","note":"Muchos sabores, 20 g de proteína","num":10000,"price":"5 por ₡10.000"},{"cat":"Para quien entrena","id":"p5240","img":"img/p5240_0.jpg","name":"Shaker","note":"","num":16000,"price":"₡16.000"},{"cat":"Para quien entrena","id":"p5241","img":"img/p5241_0.jpg","name":"Creatina Optimum Nutrition","note":"Micronizada, sabor blueberry lemonade, 60 porciones","num":22000,"price":"₡22.000"},{"cat":"Para quien entrena","fam":"oath","famLabel":"Proteína OATH","id":"p9141","img":"of/oath-icy.jpg","imgs":["img/p9141_1.jpg","img/p9141_2.jpg"],"name":"Proteína unitaria OATH Icy Blue Razz","note":"Clear Protein · 20 g","num":2500,"price":"₡2.500"},{"cat":"Para quien entrena","fam":"oath","famLabel":"Proteína OATH","id":"p9142","img":"of/oath-frosty.jpg","imgs":["img/p9142_1.jpg","img/p9142_2.jpg"],"name":"Proteína unitaria OATH Frosty Lemonade","note":"Clear Protein · 20 g","num":2500,"price":"₡2.500"},{"cat":"Para quien entrena","fam":"oath","famLabel":"Proteína OATH","id":"p9143","img":"of/oath-kiwi.jpg","imgs":["img/p9143_1.jpg","img/p9143_2.jpg"],"name":"Proteína unitaria OATH Kiwi Strawberry","note":"Clear Protein · 20 g","num":2500,"price":"₡2.500"},{"cat":"Para quien entrena","fam":"oath","famLabel":"Proteína OATH","id":"p9144","img":"of/oath-coconut.jpg","imgs":["img/p9144_1.jpg","img/p9144_2.jpg"],"name":"Proteína unitaria OATH Coconut Colada","note":"Clear Protein · 20 g","num":2500,"price":"₡2.500"},{"cat":"Para quien entrena","id":"p9145","img":"img/p9145_0.jpg","imgs":["img/p9145_1.jpg"],"name":"Cereal Premier Protein Mixed Berry Almond","note":"20 g de proteína","num":7500,"price":"₡7.500"},{"cat":"Para quien entrena","id":"p9146","img":"img/p9146_0.jpg","imgs":["img/p9146_1.jpg"],"name":"Proteína latte de vainilla Wellology Labs","note":"","num":16000,"price":"₡16.000"},{"cat":"Para quien entrena","id":"p9147","img":"of/lemme.jpg","imgs":["img/p9147_1.jpg","img/p9147_2.jpg"],"name":"Gummies para dormir Lemme Sleep","note":"14 gomitas","num":8500,"price":"₡8.500"},{"cat":"Para quien entrena","id":"p9148","img":"img/p9148_0.jpg","imgs":["img/p9148_1.jpg"],"name":"Vitamina B12 Spring Valley","note":"60 tabletas · sabor cereza","num":9000,"price":"₡9.000"},{"cat":"Para quien entrena","fam":"ball","famLabel":"Mini core balls","id":"p9211","img":"img/p9211_0.jpg","imgs":["img/p9211_1.jpg"],"name":"Mini core ball pink Gaiam 8\"","note":"Incluye guía de ejercicios","num":10500,"price":"₡10.500"},{"cat":"Para quien entrena","fam":"ball","famLabel":"Mini core balls","id":"p9212","img":"img/p9212_0.jpg","imgs":["img/p9212_1.jpg"],"name":"Mini core ball pastel 8\"","note":"Pelota de estabilidad","num":10500,"price":"₡10.500"},{"cat":"Para quien entrena","fam":"jump","famLabel":"Jump ropes","id":"p9213","img":"img/p9213_0.jpg","imgs":["img/p9213_1.jpg"],"name":"Jump rope negro ajustable","note":"Cable de 10 pies","num":11500,"price":"₡11.500"},{"cat":"Para quien entrena","fam":"jump","famLabel":"Jump ropes","id":"p9214","img":"img/p9214_0.jpg","imgs":["img/p9214_1.jpg"],"name":"Jump rope celeste ajustable","note":"Cable de 10 pies","num":11500,"price":"₡11.500"},{"cat":"Para quien entrena","fam":"sets","famLabel":"Sets de belleza","id":"p9308","img":"img/p9308_0.jpg","imgs":["img/p9308_1.jpg"],"name":"Set de 3 bandas de ejercicio Oak and Reed","note":"Light, medium y heavy","num":15000,"price":"₡15.000"},{"cat":"Para quien entrena","id":"p9309","img":"img/p9309_0.jpg","imgs":["img/p9309_1.jpg"],"name":"Pack proteína con cereal y granola Premier Protein","note":"Incluye cereal y granola de chocolate","num":10000,"price":"₡10.000"},{"cat":"Ropa","fam":"rop","famLabel":"Ropa","id":"p9326","img":"img/p9326_0.jpg","imgs":["img/p9326_1.jpg"],"name":"Camiseta California talla L","note":"Viene pequeña: la talla L funciona como M · solo disponible en L","num":10500,"price":"₡10.500"},{"cat":"Ropa","fam":"rop","famLabel":"Ropa","id":"p9327","img":"img/p9327_0.jpg","imgs":["img/p9327_1.jpg"],"name":"Camiseta gráfica talla M","note":"Estampado de cartas, cerezas y disco · algodón","num":10500,"price":"₡10.500"},{"cat":"Ropa","fam":"rop","famLabel":"Ropa","id":"p9328","img":"img/p9328_0.jpg","imgs":["img/p9328_1.jpg"],"name":"Camiseta Polo gris hombre talla M","note":"Hombre · logo bordado","num":16000,"price":"₡16.000"},{"cat":"Ropa","fam":"rop","famLabel":"Ropa","id":"p9329","img":"img/p9329_0.jpg","imgs":["img/p9329_1.jpg"],"name":"Camisa Club Room manga corta hombre talla XL","note":"Hombre · cuadros azul y verde","num":12500,"price":"₡12.500"},{"cat":"Ropa","fam":"rop","famLabel":"Ropa","id":"p9330","img":"img/p9330_0.jpg","imgs":["img/p9330_1.jpg"],"name":"Básico Guess mujer talla M","note":"Mujer · buzo con logo de triángulo","num":25000,"price":"₡25.000"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9332","img":"img/p9332_0.jpg","imgs":["img/p9332_1.jpg","img/p9332_2.jpg","img/p9332_3.jpg"],"name":"Tenis Hi-Tec Waterproof beige y rosa talla 8","note":"Impermeables · tecnología DRYTEC · talla 8","num":40000,"price":"₡40.000"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9333","img":"img/p9333_0.jpg","imgs":["img/p9333_1.jpg"],"name":"Tenis Avia café oscuro talla 38","note":"Cuero genuino · talla 38","num":35000,"price":"₡35.000"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9334","img":"img/p9334_0.jpg","imgs":["img/p9334_1.jpg"],"name":"Tenis Avia rosa palo talla 8","note":"Cuero genuino · talla 8 (mujer)","num":0,"price":"Consultar"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9335","img":"img/p9335_0.jpg","imgs":["img/p9335_1.jpg"],"name":"Tenis Puma rosa con azul talla 6","note":"Gamuza · suela de goma · talla 6","num":30000,"price":"₡30.000"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9336","img":"img/p9336_0.jpg","imgs":["img/p9336_1.jpg"],"name":"Tenis Puma café con blanco talla 8.5","note":"Gamuza · suela de goma · talla 8.5","num":40000,"price":"₡40.000"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9337","img":"img/p9337_0.jpg","imgs":["img/p9337_1.jpg"],"name":"Tenis Steve Madden café con velcro talla 38","note":"Gamuza · cierre de velcro · talla 38","num":26000,"price":"₡26.000"},{"cat":"Calzado","fam":"ten","famLabel":"Tenis","id":"p9338","img":"img/p9338_0.jpg","imgs":["img/p9338_1.jpg"],"name":"Tenis H&M azul marino talla 38","note":"Estilo running retro · talla 38","num":32000,"price":"₡32.000"},{"cat":"Ropa","id":"n-pijama-primark","img":"np/pijama-1.jpg","imgs":["np/pijama-2.jpg","np/pijama-3.jpg"],"name":"Pijama Primark rayas rosa con martinis","note":"Tallas S y M","num":24000,"price":"₡24.000"},{"cat":"Cozy y accesorios","id":"n-medias-tommy","img":"np/tommy.jpg","name":"Medias Tommy Hilfiger Mini Trouser a rayas","note":"","num":8500,"price":"₡8.500"},{"cat":"Ropa","id":"n-bata-vs","img":"np/bata-vs.jpg","name":"Bata Victoria’s Secret Cozy Plush rosa a rayas","note":"Talla XS/S","num":34000,"price":"₡34.000"},{"cat":"Cuidado personal","fam":"set-manos","famLabel":"Aromas","id":"n-set-vanilla","img":"np/set-vanilla.jpg","name":"Set gel antibacterial en spray y crema de manos Vanilla Fleece","note":"","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"set-manos","famLabel":"Aromas","id":"n-set-berry","img":"np/set-berry.jpg","name":"Set gel antibacterial en spray y crema de manos Berry Swirl","note":"","num":8500,"price":"₡8.500"},{"cat":"Cozy y accesorios","id":"n-bolso-reebok","img":"np/bolso-reebok.jpg","name":"Bolso Reebok acolchado negro 20L","note":"Capacidad 20 L","num":28000,"price":"₡28.000"},{"cat":"Cuidado personal","fam":"set-manos","famLabel":"Aromas","id":"n-set-cookie","img":"np/set-cookie.jpg","name":"Set gel antibacterial en spray y crema de manos Cookie Glow","note":"","num":8500,"price":"₡8.500"},{"cat":"Cuidado personal","fam":"sets","famLabel":"Sets de belleza","id":"p5207","img":"img/p5207_0.jpg","name":"Set de maquillaje en estuche","note":"Agotado","num":12500,"price":"₡12.500","soldOut":true},{"cat":"Cuidado personal","fam":"sets","famLabel":"Sets de belleza","id":"p5209","img":"img/p5209_0.jpg","name":"Set de labios y uñas","note":"Agotado","num":12500,"price":"₡12.500","soldOut":true},{"cat":"Cuidado personal","fam":"sets","famLabel":"Sets de belleza","id":"p5208","img":"img/p5208_0.jpg","name":"Set de cabello clean look","note":"Incluye cepillo especial · Agotado","num":10500,"price":"₡10.500","soldOut":true},{"cat":"Cozy y accesorios","id":"p5234","img":"img/p5234_0.jpg","name":"Gorra New Balance","note":"Color vino · Agotado","num":12500,"price":"₡12.500","soldOut":true}];
+const $ = id => document.getElementById(id);
+const I = {heart:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.4-7 10-7 10z"/></svg>',bag:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l1 13H5L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>',x:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',plus:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>', wa:'<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.7-5.2A8.5 8.5 0 1 1 21 12z"/><path d="M9 9.5c.4 2.2 2.3 4.1 4.5 4.5l1-1.2-1.7-.9-.7.6c-.8-.4-1.4-1-1.8-1.8l.6-.7-.9-1.7L9 9.5z"/></svg>'};
+const keys = new Map(PRODUCTS.map(p => [p.id, p]));
+const SK = 'cero-ocho-navidad-v1';
+const catList = [...new Set(PRODUCTS.map(p => p.cat))];
+let selCats = new Set(), selPrices = new Set(), favs = new Set(), cart = {}, tt;
+try { const f = JSON.parse(localStorage.getItem('cero-ocho-fav') || '[]'); if (Array.isArray(f)) f.forEach(id => keys.has(id) && favs.add(id)); } catch {}
+try { const s = JSON.parse(localStorage.getItem(SK) || '{}'); if (s && typeof s === 'object') for (const id of keys.keys()) if (Number.isInteger(s[id]) && s[id] > 0 && s[id] <= 99) cart[id] = s[id]; } catch {}
+const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+const money = n => '₡' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+const count = () => Object.values(cart).reduce((a, n) => a + n, 0);
+const total = () => Object.entries(cart).reduce((a, [id, n]) => a + keys.get(id).num * n, 0);
+function sync() { const c = count(); $('bag-count').textContent = c; $('open-bag').setAttribute('aria-label', `Abrir bolsa, ${c} ${c === 1 ? 'producto' : 'productos'}`); }
+const PR = [['r1','Hasta ₡5.000',n=>n>0&&n<=5000],['r2','₡5.000 a ₡10.000',n=>n>5000&&n<=10000],['r3','₡10.000 a ₡15.000',n=>n>10000&&n<=15000],['r4','Más de ₡15.000',n=>n>15000],['r0','Consultar precio',n=>n===0]];
+function renderSide() {
+  const cnt = c => PRODUCTS.filter(p => p.cat === c).length;
+  $('side').innerHTML = `<div class="side-head"><strong>Filtros</strong><span class="side-actions"><button type="button" class="reset" data-reset>Restablecer</button><button type="button" class="side-close" data-close aria-label="Cerrar filtros"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></span></div><div class="grp"><h4>Categoría</h4>${catList.map(c => `<label class="chk"><input type="checkbox" data-cat="${esc(c)}" ${selCats.has(c) ? 'checked' : ''}><span>${esc(c)}</span><em>${cnt(c)}</em></label>`).join('')}</div><div class="grp"><h4>Precio</h4>${PR.map(([k, l]) => `<label class="chk"><input type="checkbox" data-pr="${k}" ${selPrices.has(k) ? 'checked' : ''}><span>${l}</span></label>`).join('')}</div>`;
+}
+function renderProducts() {
+  const q = fold($('query').value);
+  const m = PRODUCTS.filter(p => (!selCats.size || selCats.has(p.cat)) && (!selPrices.size || PR.some(([k, , f]) => selPrices.has(k) && f(p.num))) && fold(p.name + ' ' + p.cat + ' ' + p.note).includes(q));
+  const chips = [...selCats].map(c => ['c:' + c, c]).concat([...selPrices].map(k => ['p:' + k, PR.find(x => x[0] === k)[1]]));
+  $('active').innerHTML = chips.map(([k, l]) => `<button type="button" class="achip" data-rm="${esc(k)}" aria-label="Quitar filtro ${esc(l)}">${esc(l)}${I.x}</button>`).join('');
+  $('result-count').textContent = `${m.length} ${m.length === 1 ? 'producto' : 'productos'}`;
+  $('product-grid').innerHTML = m.map((p, i) => `<article class="tile" style="--n:${i % 9}"><div class="vwrap"><button class="visual" type="button" data-detail="${p.id}" aria-label="Ver detalle de ${esc(p.name)}"><img src="${p.img}" alt="${esc(p.name)}" loading="lazy"></button><button class="fav" type="button" data-fav="${p.id}" aria-pressed="${favs.has(p.id)}" aria-label="Guardar ${esc(p.name)} en favoritos">${I.heart}</button></div><div class="tile-info"><div class="meta"><span class="cat">${esc(p.cat)}</span><h3>${esc(p.name)}</h3><div class="price">${esc(p.price)}</div></div><button class="add" type="button" data-add="${p.id}" aria-label="Agregar ${esc(p.name)} a la bolsa">${I.bag}</button></div></article>`).join('') || '<p class="no-results">No encontramos productos con esos filtros. Probá quitar alguno o restablecer.</p>';
+}
+function resetFilters() { selCats.clear(); selPrices.clear(); renderSide(); renderProducts(); }
+function change(id, by) {
+  const next = (cart[id] || 0) + by;
+  if (!keys.has(id) || next > 99) return false;
+  if (next <= 0) delete cart[id]; else cart[id] = next;
+  try { localStorage.setItem(SK, JSON.stringify(cart)); } catch {}
+  sync(); if ($('bag').open) renderBag(); return true;
+}
+function confetti(el) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2, cols = ['#fbafed', '#ffd98a', '#b3262e', '#6bbf94', '#ffffff'];
+  for (let i = 0; i < 12; i++) {
+    const s = document.createElement('span'), a = (Math.PI * 2 * i) / 12 + Math.random() * .4, d = 36 + Math.random() * 34;
+    s.className = 'cf'; s.style.cssText = `left:${cx}px;top:${cy}px;--c:${cols[i % cols.length]};--x:${Math.cos(a) * d}px;--y:${Math.sin(a) * d - 14}px`;
+    document.body.appendChild(s); setTimeout(() => s.remove(), 800);
+  }
+}
+function add(id, btn) {
+  const ok = change(id, 1), t = $('toast');
+  const bag = $('open-bag'); bag.classList.remove('bump'); void bag.offsetWidth; bag.classList.add('bump');
+  if (ok && btn) confetti(btn);
+  if (ok && btn && btn.classList.contains('add')) { const o = btn.innerHTML; btn.classList.add('done'); btn.innerHTML = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>'; setTimeout(() => { btn.classList.remove('done'); btn.innerHTML = o; }, 900); }
+  t.textContent = ok ? `${keys.get(id).name} en tu bolsa.` : 'Máximo de 99 unidades por producto.';
+  t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200);
+}
+function waLink() {
+  const lines = Object.entries(cart).map(([id, n]) => { const p = keys.get(id); return `- ${n} x ${p.name} (${p.price})` + (/^https?:/.test(location.href) ? `\n  Ver foto: ${location.href.split('#')[0]}#${id}` : ''); });
+  const msg = `Hola, quiero pedir de Cero Ocho:\n${lines.join('\n')}\nTotal con precio publicado: ${money(total())}`;
+  return 'https://wa.me/50685077409?text=' + encodeURIComponent(msg);
+}
+function renderBag() {
+  const rows = Object.entries(cart).map(([id, n]) => { const p = keys.get(id); return `<li class="cart-line"><img src="${p.img}" alt=""><div><h3>${esc(p.name)}</h3><div class="qty"><button type="button" data-id="${id}" data-step="-1" aria-label="Quitar una unidad de ${esc(p.name)}">−</button><span>${n}</span><button type="button" data-id="${id}" data-step="1" aria-label="Agregar una unidad de ${esc(p.name)}" ${n === 99 ? 'disabled' : ''}>+</button><button type="button" class="remove" data-id="${id}" data-step="-${n}" aria-label="Quitar ${esc(p.name)}">Quitar</button></div></div></li>`; }).join('');
+  $('bag-content').innerHTML = rows
+    ? `<ul class="cart-lines">${rows}</ul><div class="total"><span>Total</span><span>${money(total())}</span></div><p class="cart-note">El total suma solo los productos con precio publicado; los de “Consultar” se confirman por WhatsApp.</p><a class="button" style="width:100%" href="${waLink()}" target="_blank" rel="noopener">${I.wa}Pedir por WhatsApp</a>`
+    : `<h3>Tu bolsa está vacía.</h3><p class="cart-note">Agregá productos de la vitrina para armar tu pedido.</p><form method="dialog"><button class="button secondary">Volver a explorar</button></form>`;
+}
+document.addEventListener('click',e=>{const m=document.getElementById('maps');if(m&&m.open&&!m.contains(e.target))m.open=false;});
+function openDetail(id) {
+  const p = keys.get(id); if (!p) return;
+  const gal = [p.img, ...(p.imgs || [])];
+  const fam = p.fam ? PRODUCTS.filter(q => q.fam === p.fam) : [];
+  const g = gal.length > 1;
+  $('detail-content').innerHTML = `<div class="detail"><div class="gal-wrap"><div class="gal" id="gal">${gal.map((s, i) => `<img src="${s}" alt="${esc(p.name)} ${i + 1}" ${i ? 'loading="lazy"' : ''}>`).join('')}</div>${g ? `<button class="gal-nav prev" type="button" data-gal="-1" aria-label="Foto anterior">‹</button><button class="gal-nav next" type="button" data-gal="1" aria-label="Foto siguiente">›</button><div class="gal-dots" id="gal-dots">${gal.map((s, i) => `<button type="button" data-goto="${i}" class="${i ? '' : 'on'}" aria-label="Foto ${i + 1}"></button>`).join('')}</div>` : ''}</div><div class="detail-copy"><span class="eyebrow accent">${esc(p.cat)}</span><h2>${esc(p.name)}</h2>${p.note ? `<p>${esc(p.note)}</p>` : ''}<div class="price" style="margin-bottom:12px">${esc(p.price)}</div><button class="button" type="button" data-add="${p.id}">${I.plus}Agregar a mi bolsa</button></div></div>${fam.length > 1 ? `<div class="variants"><div class="variants-title">Más opciones · ${esc(p.famLabel)} <span>(${fam.length})</span></div><div class="variants-row" id="variants-row">${fam.map(q => `<button type="button" data-open="${q.id}" class="${q.id === p.id ? 'on' : ''}" title="${esc(q.name)}" aria-label="${esc(q.name)}" ${q.id === p.id ? 'aria-current="true"' : ''}><img src="${q.img}" alt=""><span>${esc(q.price)}</span></button>`).join('')}</div></div>` : ''}`;
+  const gl = $('gal'), dots = $('gal-dots');
+  if (gl && dots) gl.addEventListener('scroll', () => { const i = Math.round(gl.scrollLeft / gl.clientWidth); [...dots.children].forEach((d, k) => d.classList.toggle('on', k === i)); }, { passive: true });
+  const cur = document.querySelector('#variants-row .on'); if (cur) cur.scrollIntoView({ inline: 'center', block: 'nearest' });
+  if (!$('detail').open) $('detail').showModal(); else $('detail').scrollTo({ top: 0, behavior: 'smooth' });
+}
+$('side').addEventListener('change', e => { const t = e.target; if (t.dataset.cat) (t.checked ? selCats.add(t.dataset.cat) : selCats.delete(t.dataset.cat)); else if (t.dataset.pr) (t.checked ? selPrices.add(t.dataset.pr) : selPrices.delete(t.dataset.pr)); renderProducts(); });
+$('side').addEventListener('click', e => { if (e.target.closest('[data-reset]')) resetFilters(); if (e.target.closest('[data-close]')) { $('side').classList.remove('open'); $('open-filters').setAttribute('aria-expanded','false'); $('open-filters').focus(); } });
+$('active').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (!b) return; (b.dataset.rm[0] === 'c' ? selCats : selPrices).delete(b.dataset.rm.slice(2)); renderSide(); renderProducts(); });
+$('open-filters').addEventListener('click', () => { const o = $('side').classList.toggle('open'); $('open-filters').setAttribute('aria-expanded', String(o)); });
+$('query').addEventListener('input', renderProducts);
+$('product-grid').addEventListener('click', e => { const b = e.target.closest('[data-detail],[data-add],[data-fav]'); if (!b) return; if (b.dataset.fav) { const id = b.dataset.fav; favs.has(id) ? favs.delete(id) : favs.add(id); b.setAttribute('aria-pressed', String(favs.has(id))); b.classList.remove('pop'); void b.offsetWidth; b.classList.add('pop'); try { localStorage.setItem('cero-ocho-fav', JSON.stringify([...favs])); } catch {} } else if (b.dataset.detail) openDetail(b.dataset.detail); else add(b.dataset.add, b); });
+$('detail-content').addEventListener('click', e => {
+  const b = e.target.closest('[data-add]'); if (b) { add(b.dataset.add); return; }
+  const o = e.target.closest('[data-open]'); if (o) { openDetail(o.dataset.open); return; }
+  const gl = $('gal'); if (!gl) return;
+  const n = e.target.closest('[data-gal]'); if (n) gl.scrollBy({ left: gl.clientWidth * +n.dataset.gal, behavior: 'smooth' });
+  const d = e.target.closest('[data-goto]'); if (d) gl.scrollTo({ left: gl.clientWidth * +d.dataset.goto, behavior: 'smooth' });
+});
+$('detail').addEventListener('keydown', e => { const gl = $('gal'); if (!gl || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return; gl.scrollBy({ left: gl.clientWidth * (e.key === 'ArrowRight' ? 1 : -1), behavior: 'smooth' }); });
+$('open-bag').addEventListener('click', () => { renderBag(); $('bag').showModal(); });
+$('bag-content').addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (b) change(b.dataset.id, Number(b.dataset.step)); });
+(function ux(){
+  PRODUCTS.forEach((p, i) => { p._o = i; });
+  const isNew = p => /^n-/.test(p.id);
+  const cc = $('cchips');
+  const drawChips = () => {
+    const n = c => PRODUCTS.filter(p => p.cat === c).length;
+    const one = selCats.size === 1 ? [...selCats][0] : null;
+    cc.innerHTML = `<button type="button" data-cc="" aria-pressed="${!selCats.size}">Todo<em>${PRODUCTS.length}</em></button>` + catList.map(c => `<button type="button" data-cc="${esc(c)}" aria-pressed="${one === c}">${esc(c)}<em>${n(c)}</em></button>`).join('');
+  };
+  cc.addEventListener('click', e => {
+    const b = e.target.closest('[data-cc]'); if (!b) return;
+    const c = b.dataset.cc; selCats.clear(); if (c) selCats.add(c);
+    renderSide(); renderProducts(); drawChips();
+    const top = $('catalogo').getBoundingClientRect().top;
+    if (top < -40) $('catalogo').scrollIntoView({ behavior: 'smooth' });
+  });
+  const later = () => setTimeout(drawChips);
+  $('side').addEventListener('change', later); $('side').addEventListener('click', later); $('active').addEventListener('click', later);
+  $('sort').addEventListener('change', e => {
+    const m = e.target.value, pr = p => p.num || Infinity;
+    PRODUCTS.sort((a, b) => m === 'asc' ? pr(a) - pr(b) || a._o - b._o : m === 'desc' ? (b.num || 0) - (a.num || 0) || a._o - b._o : m === 'new' ? (isNew(b) - isNew(a)) || a._o - b._o : a._o - b._o);
+    renderProducts();
+  });
+  const tag = () => document.querySelectorAll('#product-grid [data-detail^="n-"]').forEach(b => { const w = b.closest('.vwrap'); if (w && !w.querySelector('.badge')) w.insertAdjacentHTML('beforeend', '<span class="badge">Nuevo</span>'); });
+  new MutationObserver(tag).observe($('product-grid'), { childList: true });
+  const up = document.createElement('button');
+  up.type = 'button'; up.className = 'totop'; up.setAttribute('aria-label', 'Volver al catálogo');
+  up.innerHTML = '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
+  up.addEventListener('click', () => $('catalogo').scrollIntoView({ behavior: 'smooth' }));
+  document.body.appendChild(up);
+  addEventListener('scroll', () => up.classList.toggle('on', scrollY > 1400), { passive: true });
+  drawChips();
+})();
+(function soldOut(){
+  const OUT = ['set de maquillaje en estuche', 'set de labios y unas', 'set de cabello clean look', 'gorra new balance'];
+  const so = new Set();
+  PRODUCTS.forEach(p => { if (OUT.includes(fold(p.name))) { p.soldOut = true; so.add(p.id); if (!/agotado/i.test(p.note)) p.note = p.note ? p.note + ' · Agotado' : 'Agotado'; } });
+  const keep = PRODUCTS.filter(p => !p.soldOut), out = PRODUCTS.filter(p => p.soldOut);
+  PRODUCTS.length = 0; PRODUCTS.push(...keep, ...out); PRODUCTS.forEach((p, i) => { p._o = i; });
+  const mark = () => document.querySelectorAll('#product-grid .tile').forEach(t => {
+    const b = t.querySelector('[data-detail]'); if (!b || !so.has(b.dataset.detail) || t.classList.contains('so')) return;
+    t.classList.add('so'); t.querySelector('.vwrap').insertAdjacentHTML('beforeend', '<span class="badge out">Agotado</span>');
+    const a = t.querySelector('[data-add]'); if (a) a.setAttribute('aria-label', 'Agotado');
+  });
+  new MutationObserver(mark).observe($('product-grid'), { childList: true });
+  const _add = add;
+  add = (id, btn) => { if (so.has(id)) { const t = $('toast'); t.textContent = 'Este producto está agotado.'; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200); return; } _add(id, btn); };
+  for (const id of so) if (cart[id]) delete cart[id];
+})();
+(function giftQuiz2(){
+  const Q = [
+    {k:'who', t:'¿Para quién es el regalo?', o:[['ella','Para ella'],['el','Para él'],['kids','Para niños'],['any','Para cualquiera']]},
+    {k:'like', t:'¿Qué le gusta?', o:[['beauty','Cuidado personal y belleza'],['sweet','Dulces'],['home','Velas y hogar'],['fit','Deporte y bienestar'],['wear','Ropa y accesorios'],['any','Un poco de todo']]},
+    {k:'budget', t:'¿Cuánto querés gastar?', o:[['5','Hasta ₡5.000'],['10','₡5.000 a ₡10.000'],['20','₡10.000 a ₡20.000'],['99','Más de ₡20.000']]}
+  ];
+  const RE = {
+    beauty:/cuidado|belleza|locion|body|mist|maquillaje|labio|gloss|perfume|eos|victoria|splash|crema|jabon|antibacterial|cabello|lip|pestan|vaseline|glow/,
+    sweet:/dulce|reese|hershey|peeps|sour patch|chocolate|sarten|jengibre|bolsita|lata|caja de metal|kisses/,
+    home:/vela|hogar|lonchera|esponja|scrub|bolsa reutilizable/,
+    fit:/pilates|proteina|creatina|yeti|owala|botella|shaker|ball|jump|banda|oath|premier|gummies|vitamina|barras|ozark|grip|reebok/,
+    wear:/medias|gorra|bolso|pantufla|camiseta|camisa|pijama|bata|ropa|basico|calzado|tenis|guess/
+  };
+  const WHO = {
+    ella:[/rosa|mujer|labio|gloss|maquillaje|pink|victoria|pijama|bata|eos|lip|pestan|perfume|bolso|pilates|cereza|lazo/, /hombre|masculino|him/],
+    el:[/hombre|masculino|him|unisex|creatina|proteina|gorra|yeti|polo|club room|reebok|adidas|new balance/, /mujer|rosa|labio|gloss|maquillaje|pijama|bata|lip|pestan|pilates|cereza/],
+    kids:[/dulce|peeps|sour|reese|hershey|jengibre|kids|jr|bolsita|kisses/, /creatina|proteina|vitamina|perfume|mist|hombre|mujer/]
+  };
+  const RANGE = {5:[0,5000], 10:[5000,10000], 20:[10000,20000], 99:[20000,Infinity]};
+  let ans = {}, step = 0; const body = $('quiz-body');
+  const card = p => `<article><img src="${p.img}" alt="" loading="lazy"><div><h4>${esc(p.name)}</h4><b>${esc(p.price)}</b><div class="row"><button type="button" data-qv="${p.id}">Ver</button><button type="button" class="pri" data-qa="${p.id}">Agregar</button></div></div></article>`;
+  function results() {
+    const who = ans.who.includes('any') ? [] : ans.who, like = ans.like.includes('any') ? [] : ans.like, rs = ans.budget.map(b => RANGE[b]);
+    const maxB = Math.max(...rs.map(r => r[1]));
+    const scored = PRODUCTS.map(p => {
+      const t = fold(p.name + ' ' + p.cat + ' ' + p.note); let s = 0;
+      if (!like.length || like.some(k => RE[k].test(t))) s += 4; else s -= 6;
+      if (who.length) { if (who.some(w => WHO[w][0].test(t))) s += 2; else if (who.every(w => WHO[w][1].test(t))) s -= 4; }
+      if (p.num && rs.some(([a, b]) => p.num > a && p.num <= b)) s += 3; else if (p.num && p.num <= maxB) s += 0; else if (p.num) s -= 5; else s -= 1;
+      return [s + (/^n-/.test(p.id) ? .5 : 0), p];
+    }).filter(([s, p]) => s > 0 && !p.soldOut).sort((a, b) => b[0] - a[0]).slice(0, 12).map(x => x[1]);
+    body.innerHTML = `<div class="qstep">Tus sugerencias</div><h3>${scored.length ? 'Creemos que le va a encantar' : 'No encontramos algo exacto'}</h3>` + (scored.length ? `<div class="qres">${scored.map(card).join('')}</div>` : '<p class="cart-note">Probá con más opciones o con “Un poco de todo”.</p>') + '<button type="button" class="qback" data-qr>Hacer el test de nuevo</button>';
+  }
+  function draw() {
+    if (step >= Q.length) return results();
+    const q = Q[step], sel = ans[q.k] || [];
+    body.innerHTML = `<div class="qstep">Pregunta ${step + 1} de ${Q.length}</div><h3>${q.t}</h3><p class="qhint">Podés elegir varias.</p><div class="qopts">${q.o.map(([v, l]) => `<button type="button" data-qo="${v}" aria-pressed="${sel.includes(v)}">${l}</button>`).join('')}</div><div class="qnav">${step ? '<button type="button" class="qback" data-qb>Atrás</button>' : '<span></span>'}<button type="button" class="button" data-qn ${sel.length ? '' : 'disabled'}>${step === Q.length - 1 ? 'Ver regalos' : 'Siguiente'}</button></div>`;
+  }
+  body.addEventListener('click', e => {
+    const o = e.target.closest('[data-qo]');
+    if (o) { const k = Q[step].k, v = o.dataset.qo; let s = ans[k] || []; s = s.includes(v) ? s.filter(x => x !== v) : (v === 'any' ? ['any'] : [...s.filter(x => x !== 'any'), v]); ans[k] = s; draw(); return; }
+    if (e.target.closest('[data-qn]')) { if ((ans[Q[step].k] || []).length) { step++; draw(); body.closest('dialog').scrollTo({ top: 0 }); } return; }
+    if (e.target.closest('[data-qb]')) { step--; draw(); return; }
+    if (e.target.closest('[data-qr]')) { step = 0; ans = {}; draw(); return; }
+    const v = e.target.closest('[data-qv]'); if (v) { $('quiz').close(); openDetail(v.dataset.qv); return; }
+    const a = e.target.closest('[data-qa]'); if (a) add(a.dataset.qa, a);
+  });
+  const open = () => { step = 0; ans = {}; draw(); $('quiz').showModal(); };
+  $('hero-quiz').addEventListener('click', open);
+})();
+(function giftQuizOld(){ return;
+  const Q = [
+    {k:'who', t:'¿Para quién es el regalo?', o:[['ella','Para ella'],['el','Para él'],['kids','Para niños'],['any','Para cualquiera']]},
+    {k:'like', t:'¿Qué le gusta?', o:[['beauty','Cuidado personal y belleza'],['sweet','Dulces'],['home','Velas y hogar'],['fit','Deporte y bienestar'],['wear','Ropa y accesorios'],['any','Un poco de todo']]},
+    {k:'budget', t:'¿Cuánto querés gastar?', o:[['5','Hasta ₡5.000'],['10','₡5.000 a ₡10.000'],['20','₡10.000 a ₡20.000'],['99','Más de ₡20.000']]}
+  ];
+  const RE = {
+    beauty:/cuidado|belleza|locion|body|mist|maquillaje|labio|gloss|perfume|eos|victoria|splash|crema|jabon|antibacterial|cabello|lip|pestan|vaseline|glow/,
+    sweet:/dulce|reese|hershey|peeps|sour patch|chocolate|sarten|jengibre|bolsita|lata|caja de metal|kisses/,
+    home:/vela|hogar|lonchera|esponja|scrub|bolsa reutilizable/,
+    fit:/pilates|proteina|creatina|yeti|owala|botella|shaker|ball|jump|banda|oath|premier|gummies|vitamina|barras|ozark|grip/,
+    wear:/medias|gorra|bolso|pantufla|camiseta|camisa|pijama|bata|ropa|basico|calzado|tenis|guess/
+  };
+  const WHO = {
+    ella:[/rosa|mujer|labio|gloss|maquillaje|pink|victoria|pijama|bata|eos|lip|pestan|perfume|bolso|pilates|cereza|lazo/, /hombre|masculino|him/],
+    el:[/hombre|masculino|him|unisex|creatina|proteina|gorra|yeti|polo|club room|reebok|adidas|new balance/, /mujer|rosa|labio|gloss|maquillaje|pijama|bata|lip|pestan|pilates|cereza/],
+    kids:[/dulce|peeps|sour|reese|hershey|jengibre|kids|jr|bolsita|kisses|calendario/, /creatina|proteina|vitamina|perfume|mist|hombre|mujer/],
+    any:[/$^/, /$^/]
+  };
+  const ans = {}; let step = 0; const body = $('quiz-body');
+  const card = p => `<article><img src="${p.img}" alt="" loading="lazy"><div><h4>${esc(p.name)}</h4><b>${esc(p.price)}</b><div class="row"><button type="button" data-qv="${p.id}">Ver</button><button type="button" class="pri" data-qa="${p.id}">Agregar</button></div></div></article>`;
+  function results() {
+    const max = {5:5000, 10:10000, 20:20000, 99:Infinity}[ans.budget], min = {5:0, 10:5000, 20:10000, 99:20000}[ans.budget];
+    const [good, bad] = WHO[ans.who];
+    const scored = PRODUCTS.map(p => {
+      const t = fold(p.name + ' ' + p.cat + ' ' + p.note); let s = 0;
+      if (ans.like === 'any' || RE[ans.like].test(t)) s += 4; else s -= 6;
+      if (good.test(t)) s += 2; if (bad.test(t)) s -= 4;
+      if (p.num && p.num <= max && p.num > min) s += 3; else if (p.num && p.num <= max) s += 1; else if (p.num) s -= 5; else s -= 1;
+      return [s + (/^n-/.test(p.id) ? .5 : 0), p];
+    }).filter(([s]) => s > 0).sort((a, b) => b[0] - a[0]).slice(0, 9).map(x => x[1]);
+    body.innerHTML = `<div class="qstep">Tus sugerencias</div><h3>${scored.length ? 'Creemos que le va a encantar' : 'No encontramos algo exacto'}</h3>` + (scored.length ? `<div class="qres">${scored.map(card).join('')}</div>` : '<p class="cart-note">Probá con otro presupuesto o con “Un poco de todo”.</p>') + '<button type="button" class="qback" data-qr>Hacer el test de nuevo</button>';
+  }
+  function draw() {
+    if (step >= Q.length) return results();
+    const q = Q[step];
+    body.innerHTML = `<div class="qstep">Pregunta ${step + 1} de ${Q.length}</div><h3>${q.t}</h3><div class="qopts">${q.o.map(([v, l]) => `<button type="button" data-qo="${v}">${l}</button>`).join('')}</div>` + (step ? '<button type="button" class="qback" data-qb>Atrás</button>' : '');
+  }
+  body.addEventListener('click', e => {
+    const o = e.target.closest('[data-qo]'); if (o) { ans[Q[step].k] = o.dataset.qo; step++; draw(); return; }
+    if (e.target.closest('[data-qb]')) { step--; draw(); return; }
+    if (e.target.closest('[data-qr]')) { step = 0; draw(); return; }
+    const v = e.target.closest('[data-qv]'); if (v) { $('quiz').close(); openDetail(v.dataset.qv); return; }
+    const a = e.target.closest('[data-qa]'); if (a) add(a.dataset.qa, a);
+  });
+  $('open-quiz').addEventListener('click', () => { step = 0; draw(); $('quiz').showModal(); });
+})();
+sync(); renderSide(); renderProducts();
+(function xmas() {
+  const bw = $('bulbs'), n = Math.max(14, Math.round(innerWidth / 34));
+  bw.innerHTML = Array.from({ length: n }, (_, i) => `<i style="--d:${(i % 7) * -.35}s"></i>`).join('');
+  const hs = $('hsnow');
+  hs.innerHTML = Array.from({ length: 22 }, (_, i) => { const s = 3 + (i * 7) % 5; return `<i style="left:${(i * 47) % 100}%;width:${s}px;height:${s}px;--t:${7 + (i * 3) % 6}s;--d:${-(i * 1.3) % 9}s"></i>`; }).join('');
+  const now = new Date(), xm = new Date(now.getFullYear(), 11, 25), cd = $('countdown'), tx = $('cd-text');
+  const days = Math.ceil((xm - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+  if (days > 1) tx.innerHTML = `Faltan <strong>${days}</strong> días para Navidad`;
+  else if (days === 1) tx.innerHTML = `<strong>Mañana</strong> es Navidad`;
+  else if (days === 0) tx.innerHTML = `<strong>Hoy</strong> es Navidad`;
+  else tx.textContent = 'Feliz Navidad';
+  cd.hidden = false;
+})();
+if ('IntersectionObserver' in window) {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+} else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+(function(){ const go = () => { const id = decodeURIComponent(location.hash.slice(1)); if (id && keys.has(id)) openDetail(id); }; setTimeout(go, 400); window.addEventListener('hashchange', go); })();
+</script>
+</body>
+</html>
